@@ -1615,7 +1615,7 @@ def main() -> None:
     <figure class="guide-hero-fig"><img src="../../{g['image']}" alt="{esc(g['image_alt'])}"></figure>
     {g['body_html']}
     <h2>Recommended {BRAND} Hardware Models</h2>
-    <div class="product-grid" style="margin-top:14px">{related_html}</div>
+    <div class="guide-product-grid">{related_html}</div>
     <h2>Frequently Asked Questions</h2>
     {faq_html}
   </article>
