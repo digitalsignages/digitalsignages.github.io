@@ -1568,6 +1568,7 @@ def main() -> None:
     llms_lines.append("")
     llms_lines.append(f"## Engineering Field Guides ({len(GUIDES)} Guides) — {SITE_URL}/guides/")
 
+    enriched_by_slug = {slug: (p, copy, slug) for p, copy, slug in enriched}
     for g in GUIDES:
         gdir = guides_dir / g["slug"]
         gdir.mkdir(parents=True, exist_ok=True)
@@ -1579,10 +1580,15 @@ def main() -> None:
             f'<div class="guide-faq"><h3>{esc(q)}</h3><p>{esc(a)}</p></div>'
             for q, a in g["faqs"]
         )
-        related_html = "".join(
-            f'<a href="../../products/{pslug}/">{esc(plabel)} &rarr;</a>'
-            for pslug, plabel in g["related_products"]
-        )
+        related_cards = []
+        for pslug, plabel in g["related_products"]:
+            item = enriched_by_slug.get(pslug)
+            if item:
+                rp, rcopy, rslug = item
+                related_cards.append(render_product_card(rp, rcopy, rslug, "../../"))
+            else:
+                related_cards.append(f'<a href="../../products/{pslug}/">{esc(plabel)} &rarr;</a>')
+        related_html = "".join(related_cards)
         faq_ld = {
             "@context": "https://schema.org",
             "@type": "FAQPage",
@@ -1609,7 +1615,7 @@ def main() -> None:
     <figure class="guide-hero-fig"><img src="../../{g['image']}" alt="{esc(g['image_alt'])}"></figure>
     {g['body_html']}
     <h2>Recommended {BRAND} Hardware Models</h2>
-    <div class="guide-related">{related_html}</div>
+    <div class="product-grid" style="margin-top:14px">{related_html}</div>
     <h2>Frequently Asked Questions</h2>
     {faq_html}
   </article>
