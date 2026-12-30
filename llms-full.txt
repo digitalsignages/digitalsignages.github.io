@@ -1,0 +1,1451 @@
+# eellnet — 2026 Commercial Digital Signage Product Catalog
+
+> Official product catalog of Shenzhen GZY Technology Co., Ltd (eellnet), a Shenzhen manufacturer of commercial Android digital signage, meeting room displays with LED light bars, L-type kiosks, POS terminals, smart home control panels, medical displays, and touchscreen monitors.
+
+## Official Links & Contact
+- Catalog Home: https://digitalsignages.github.io/
+- All Products List: https://digitalsignages.github.io/products/
+- 2026 Flipbook Catalogue: https://digitalsignages.github.io/catalogue-book.html
+- Official Website: https://www.eellnet.com/
+- Contact Page: https://www.eellnet.com/contactus
+- Email: info@eellnet.com
+- WhatsApp: https://wa.me/8617757838687 (+86 17757838687)
+- Address: Room 704, Building 14, Jingfa Manufacturing Area, Gushu Community, Xixiang Street, Bao'an District, Shenzhen, Guangdong 518000, China
+
+## Product Index (55 Models Across 13 Categories)
+
+## 01-01 — 10.1" Android Commercial All-in-One PC with Built-in Battery
+- URL: https://digitalsignages.github.io/products/01-01-10-1-android-commercial-all-in-one-pc/
+- Category: Android Commercial All-in-One PC
+- Summary: The eellnet 01-01 is a 10.1" android commercial all-in-one pc featuring a 1280×800 display, powered by RK3576S, running Android 14. Key hardware highlights include 4GB RAM / 64GB storage, Wi-Fi 6, built-in battery (3.8V/5000mAh), 5.0MP camera.
+- Screen Size: 10.1"
+- Panel Type: LCD panel
+- Resolution: 1280×800
+- Interactive Touch: 10-Point Full Lamination,Capacitive touch screen
+- Brightness: 250cd/m2
+- View Angle: 85/85/85/85(L/R/U/D)
+- Contrast Ratio: 800:1
+- Aspect Ratio: 16:10
+- Camera: 5.0MP
+- Chipset: RK3576S Quad core cortex A72+Quad core cortex A53
+- System Memory: 4GB
+- Flash Memory: 64GB
+- OS: Android 14
+- Communication: IEEE 802.11a/b/g/n/ac/ax (Wi-Fi 6)
+- Input/Output: USB-A/Type-C×2
+- Battery: 3.8V/5000mAh
+- VESA Mount: 100x100mm
+- Speaker: 8Ω×1W×2
+- Power Input: 5V/2A
+- Color: Black/White
+- Product Size (LxWxH): 242.3×161.1×23mm
+
+## 01-02 — 10.95" Android Commercial All-in-One PC with Built-in Battery
+- URL: https://digitalsignages.github.io/products/01-02-10-95-android-commercial-all-in-one-pc/
+- Category: Android Commercial All-in-One PC
+- Summary: The eellnet 01-02 is a 10.95" android commercial all-in-one pc featuring a 1920×1200 display, powered by RK3576S, running Android 14. Key hardware highlights include 4GB RAM / 64GB storage, Wi-Fi 6, built-in battery (3.8V/5000mAh), 5.0MP camera.
+- Screen Size: 10.95"
+- Panel Type: LCD panel
+- Resolution: 1920×1200
+- Interactive Touch: 10-Point Full Lamination, Capacitive touch screen
+- Brightness: 280cd/m2
+- View Angle: 80/80/80/80(L/R/U/D)
+- Contrast Ratio: 1500:1
+- Aspect Ratio: 16:10
+- Camera: 5.0MP
+- Chipset: RK3576S Quad core cortex A72+Quad core cortex A53
+- System Memory: 4GB
+- Flash Memory: 64GB
+- OS: Android 14
+- Communication: IEEE 802.11a/b/g/n/ac/ax (Wi-Fi 6)
+- Input/Output: USB-A/Type-C×2
+- Battery: 3.8V/5000mAh
+- VESA Mount: 100x100mm
+- Speaker: 8Ω×1W×2
+- Power Input: 5V/2A
+- Color: Black/White
+- Product Size (LxWxH): 255.9×167.4×22.5mm
+
+## 02-01 — 10.95" Android Commercial Tablet with Built-in Battery
+- URL: https://digitalsignages.github.io/products/02-01-10-95-android-commercial-tablet/
+- Category: Android Commercial Tablet
+- Summary: The eellnet 02-01 is a 10.95" android commercial tablet featuring a 1920×1200 display, powered by MT8781 / RK3576S, running Android 16. Key hardware highlights include 4GB/6GB RAM / 64GB/128GB storage, Wi-Fi 6, built-in battery (3.8V/8000mAh), Front camera 500W Fixed focus Rear camera 1300W Auto focus (AF) camera.
+- Screen Size: 10.95"
+- Panel Type: LCD panel
+- Resolution: 1920×1200
+- Interactive Touch: 10-Point In cell,Capacitive touch
+- Brightness: 280cd/m2
+- View Angle: 80/80/80/80(L/R/U/D)
+- Contrast Ratio: 1500:1
+- Aspect Ratio: 16:10
+- Camera: Front camera 500W Fixed focus Rear camera 1300W Auto focus (AF)
+- Chipset: MT8781, 2x Arm Cortex-A76 + 6x Arm Cortex-A55 RK3576S Quad core cortex A72+Quad core cortex A53, Maximum frequency 2.2GHz
+- System Memory: 4GB/6GB
+- Flash Memory: 64GB/128GB
+- OS: Android 16
+- Communication: IEEE 802.11a/b/g/n/ac (MT8781) IEEE 802.11a/b/g/n/ac/ax (RK3576S)
+- Input/Output: Type-C/Headphone jack/SD/TF/Docking/Button
+- Battery: 3.8V/8000mAh
+- Microphone: Single microphone
+- Speaker: 8Ω/1W ×4
+- Power Input: 12V/2A
+- Color: Grey
+- Product Size (LxWxH): 257.3×169.46×9.85mm
+
+## 02-02 — 10.95" Android Commercial Tablet with Built-in Battery
+- URL: https://digitalsignages.github.io/products/02-02-10-95-android-commercial-tablet/
+- Category: Android Commercial Tablet
+- Summary: The eellnet 02-02 is a 10.95" android commercial tablet featuring a 1920×1200 display, powered by MT8781 / RK3576S, running Android 16. Key hardware highlights include 4GB/6GB RAM / 64GB/128GB storage, Wi-Fi 6, built-in battery (3.8V/8000mAh), Front camera 500W Fixed focus Rear camera 1300W Auto focus (AF) camera.
+- Screen Size: 10.95"
+- Panel Type: LCD panel
+- Resolution: 1920×1200
+- Interactive Touch: 10-Point In cell,Capacitive touch screen
+- Brightness: 280cd/m2
+- View Angle: 80/80/80/80(L/R/U/D)
+- Contrast Ratio: 1500:1
+- Aspect Ratio: 16:10
+- Camera: Front camera 500W Fixed focus Rear camera 1300W Auto focus (AF)
+- Chipset: MT8781, 2x Arm Cortex-A76 + 6x Arm Cortex-A55 RK3576S Quad core cortex A72+Quad core cortex A53, Maximum frequency 2.2GHz
+- System Memory: 4GB/6GB
+- Flash Memory: 64GB/128GB
+- OS: Android 16
+- Communication: IEEE 802.11b/g/n/a/ac (MT8781) IEEE 802.11a/b/g/n/ac/ax (RK3576S)
+- Input/Output: Type-C/Headphone jack/SD/TF/Docking/Button
+- Battery: 3.8V/8000mAh
+- Microphone: Single microphone
+- Speaker: 8Ω/1W ×2
+- Power Input: Adapter 5V/2A; 86 Box AC 100-240V (50-60Hz) to 9V/2A.
+- Color: Grey
+- Product Size (LxWxH): 257.37×168.92×12.25mm
+
+## 03-01 — 15.6"–32" Commercial All-in-One Cash Register
+- URL: https://digitalsignages.github.io/products/03-01-15-6-21-5-23-8-27-32-commercial-all-in-one-cash-register/
+- Category: Commercial All-in-One Cash Register
+- Summary: The eellnet 03-01 is a 15.6"–32" commercial all-in-one cash register featuring a 1080×1920 display, powered by RK3576, running Android 14. Key hardware highlights include 4GB RAM / 64GB storage, Wi-Fi 6.
+- Screen Size: 15.6"/21.5"/23.8"/27"/32"
+- Panel Type: LCD panel
+- Resolution: 1080×1920
+- Interactive Touch: 10-Point capacitive
+- Brightness: 400cd/m2
+- Aspect Ratio: 16:9
+- Chipset: RK3576, Quad-core Cortex A53 + quad-core Cortex A72
+- System Memory: 4GB
+- Flash Memory: 64GB
+- OS: Android 14
+- Communication: IEEE 802.11a/b/g/n/ac/ax (Wi-Fi 6 ) Bluetooth 5.4
+- Interface: TF / Serial port / RJ11/HDMI IN/RJ45/USB-A×2/Type-C/RJ12/Power socket
+- External devices: Support external NFC/RFID(optional) Support external 8-megapixel camera (optional) Support external MSR magnetic stripe reader (optional) Support external barcode scanner (optional)
+- VESA Mount: 75x75mm/100x100mm
+- Microphone: Standard configuration with 4 microphones, supports noise reduction and echo cancellation
+- Speaker: 4Ω/3W×2; 4Ω/5W×2;
+- Process: Full Lamination
+- Power Input: 24V/3A; 24V/4A; 24V/5A
+- Color: Black
+- Product Size (LxWxH): 223.4×39.5×373.9mm/307.18×40×516.46mm 573.1×43.50×342mm/643.88×51.75×382.31mm 744.4×63.9×438.9mm
+
+## 04-01 — 15.6"–23.8" Kitchen Digital Signage with IP65 Waterproof
+- URL: https://digitalsignages.github.io/products/04-01-15-6-21-5-23-8-kitchen-digital-signage/
+- Category: Kitchen Digital Signage
+- Summary: The eellnet 04-01 is a 15.6"–23.8" kitchen digital signage featuring a 1920×1080 display, powered by RK3576S, running Android 14. Key hardware highlights include 4GB RAM / 64GB storage, Wi-Fi 6, waterproof rating Front IP65, back IP54, 8.0MP camera.
+- Screen Size: 15.6"/21.5"/23.8"
+- Panel Type: LCD panel
+- Resolution: 1920×1080
+- Interactive Touch: 10-Point Capacitive touch screen
+- Brightness: 400cd/m2
+- View Angle: 85/85/85/85(L/R/U/D); 89/89/89/89(L/R/U/D)
+- Contrast Ratio: 1000:1/3000:1
+- Aspect Ratio: 16：9
+- Camera: 8.0MP
+- Chipset: RK3576S Quad core cortex A72+Quad core cortex A53
+- System Memory: 4GB
+- Flash Memory: 64GB
+- OS: Android 14
+- Communication: IEEE 802.11a/b/g/n/ac/ax (Wi-Fi 6 ) Bluetooth 5.4
+- Input/Output: RJ45/USB-A×2/Type-C/HDMI IN/Power Jack
+- Waterproof rating: Front IP65, back IP54
+- VESA Mount: 100x100mm/75x75mm
+- Speaker: 4Ω×3W×2/4Ω×5W×2
+- Power Input: 12V/2A; 12V/3A; 12V/5A
+- Storage Temperature: -20℃--60℃
+- Process: Full Lamination, Waterproof, Dustproof, High-Temperature Resistance
+- Material: Stainless steel/Sheet metal
+- Product Size (LxWxH): 257.37×168.92×12.25mm/513.86×55.3×305.58/568.4×54.6×337.86mm
+
+## 04-02 — 15.6"–23.8" Kitchen Digital Signage with IP65 Waterproof
+- URL: https://digitalsignages.github.io/products/04-02-15-6-21-5-23-8-kitchen-digital-signage/
+- Category: Kitchen Digital Signage
+- Summary: The eellnet 04-02 is a 15.6"–23.8" kitchen digital signage featuring a 1920×1080 display, powered by RK3588S2, running Android 13. Key hardware highlights include 8GB RAM / 128GB storage, Wi-Fi 6, waterproof rating Front IP65, back IP54, 8.0MP camera.
+- Screen Size: 15.6"/21.5"/23.8"
+- Panel Type: LCD panel
+- Resolution: 1920×1080
+- Interactive Touch: 10-Point Capacitive touch screen
+- Brightness: 400cd/m2
+- View Angle: 85/85/85/85(L/R/U/D); 89/89/89/89(L/R/U/D)
+- Contrast Ratio: 1000:1/3000:1
+- Aspect Ratio: 16：9
+- Camera: 8.0MP
+- Chipset: RK3588S2 Quad core cortex A76+Quad core cortex A55
+- System Memory: 8GB
+- Flash Memory: 128GB
+- OS: Android 13
+- Communication: IEEE 802.11a/b/g/n/ac/ax (Wi-Fi 6 ) with Mu-MIMO standard Bluetooth 5.3
+- Input/Output: RJ45/USB-A×2/Type-C/HDMI IN/Power Jack
+- Waterproof rating: Front IP65, back IP54
+- VESA Mount: 100x100mm/75x75mm
+- Speaker: 4Ω×3W×2/4Ω×5W×2
+- Power Input: 12V/2A; 12V/3A; 12V/5A
+- Storage Temperature: -20℃--60℃
+- Process: Full Lamination, Waterproof, Dustproof, High-Temperature Resistance
+- Material: Stainless steel/Sheet metal
+- Product Size (LxWxH): 343.56×47.2×228mm/513.86×55.3×305.58mm/568.4×54.6×337.86mm
+
+## 05-01 — 21.5" Digital Signage with Built-in Battery
+- URL: https://digitalsignages.github.io/products/05-01-21-5-digital-signage/
+- Category: Digital Signage
+- Summary: The eellnet 05-01 is a 21.5" digital signage featuring a 1080×1920 display, powered by RK3399 / RK3576S, running Android 12(RK3399)/14(RK3576S). Key hardware highlights include 4GB RAM / 64GB storage, Wi-Fi 6, built-in battery (14.6V/5200mAh), Optional External USB type camera 8.0MP camera.
+- Screen Size: 21.5"
+- Panel Type: LCD panel
+- Resolution: 1080×1920
+- Interactive Touch: 10-Point capacitive touch
+- Brightness: 250cdm2
+- View Angle: 89/89/89/89(L/R/U/D)
+- Contrast Ratio: 3000:1
+- Aspect Ratio: 16:9
+- Camera: Optional External USB type camera 8.0MP
+- Chipset: RK3399 Dual core cortex A72+Quad core cortex A53 RK3576S Quad core cortex A53+Quad core cortex A72
+- System Memory: 4GB
+- Flash Memory: 64GB
+- OS: Android 12(RK3399)/14(RK3576S),other
+- Communication: WiFi 802.11a/b/g/n/ac/ax(Wi-Fi 6 ) with MIMO standard , Bluetooth
+- Interface: DC power input, Type C, USB Host×2, HDMI IN, RJ45
+- Battery: 14.6V/5200mAh
+- VESA Mount: 100x100mm
+- Speaker: 4Ω×5W×2
+- Power Input: 18V/3A
+- Color: Black/White/Customized Color
+- Product Size (LxWxH): 510.24×308.24×34.12×1192.5mm
+
+## 05-02 — 23.8" Digital Signage with Built-in Battery
+- URL: https://digitalsignages.github.io/products/05-02-23-8-digital-signage/
+- Category: Digital Signage
+- Summary: The eellnet 05-02 is a 23.8" digital signage featuring a 1920x1080 display, powered by RK3576S / RK3588S2, running Android 13(RK3588S2)/14(RK3576S). Key hardware highlights include 4GB(RK3576S),8GB(RK3588S2) RAM / 64GB(RK3576S),128GB(RK3588S2) storage, Wi-Fi 6, built-in battery (14.6V/6800mAh), Optional External USB type camera 8.0MP camera.
+- Screen Size: 23.8"
+- Panel Type: LCD panel
+- Resolution: 1920x1080
+- Interactive Touch: 10-Point Capacitive touch screen
+- Brightness: 250cdm2
+- View Angle: 89/89/89/89(L/R/U/D)
+- Contrast Ratio: 1000:1
+- Aspect Ratio: 16:9
+- Camera: Optional External USB type camera 8.0MP
+- Chipset: RK3576S Quad core cortex A53+Quad core cortex A72 RK3588S2 Quad core cortex A55+Quad core cortex A76
+- System Memory: 4GB(RK3576S),8GB(RK3588S2)
+- Flash Memory: 64GB(RK3576S),128GB(RK3588S2)
+- OS: Android 13(RK3588S2)/14(RK3576S),other
+- Communication: WiFi 802.11a/b/g/n/ac/ax(Wi-Fi 6 ) with MIMO standard , Bluetooth
+- Interface: DC power input, Type C, USB Host×2, HDMI IN, RJ45
+- Battery: 14.6V/6800mAh
+- VESA Mount: 100x100mm
+- Speaker: 4Ω×5W×2
+- Power Input: 18V/3A
+- Color: Black/White/Customized Color
+- Product Size (LxWxH): 335.77×549.7×34.12×1213mm
+
+## 05-03 — 32" Digital Signage (FHD / 4K Optional)
+- URL: https://digitalsignages.github.io/products/05-03-32-digital-signage/
+- Category: Digital Signage
+- Summary: The eellnet 05-03 is a 32" digital signage featuring a 1920x1080 / 3480x2160 (SW3295T-4K/SW3299T-4K) display, powered by RK3399 / RK3576S, running Android 12(RK3399)/13(RK3588S2)/14(RK3576S). Key hardware highlights include 4GB,8GB(RK3588S2) RAM / 64GB,128GB(RK3588S2) storage, Wi-Fi 6, built-in battery (14.6V/15000mAh), Optional External USB type camera 8.0MP camera.
+- Screen Size: 32"
+- Panel Type: LCD panel
+- Resolution: 1920x1080,3480x2160 (SW3295T-4K/SW3299T-4K)
+- Interactive Touch: 10-Point capacitive touch
+- Brightness: 250cdm2
+- View Angle: 89/89/89/89(L/R/U/D)
+- Contrast Ratio: 1200:1,3000:1(SW3295T-4K/SW3299T-4K)
+- Aspect Ratio: 16:9
+- Camera: Optional External USB type camera 8.0MP
+- Chipset: RK3399 Dual core cortex A72+Quad core cortex A53 RK3576S Quad core cortex A53+Quad core cortex A72 RK3588S2 Quad core cortex A55+Quad core cortex A76
+- System Memory: 4GB,8GB(RK3588S2)
+- Flash Memory: 64GB,128GB(RK3588S2)
+- OS: Android 12(RK3399)/13(RK3588S2)/14(RK3576S),other
+- Communication: WiFi 802.11a/b/g/n/ac/ax(Wi-Fi 6 ) with MIMO standard , Bluetooth
+- Interface: DC power input, Type C, USB Host×2, HDMI IN, RJ45
+- Battery: 14.6V/15000mAh
+- VESA Mount: 100x100mm
+- Speaker: 4Ω×5W×2
+- Power Input: 18V/5A
+- Color: Black/White/Customized Color
+- Product Size (LxWxH): 432×733.40×34.12×1213mm
+
+## 06-01 — 15.6" Ultra-narrow Bezel Intelligent Digital Signage with PoE
+- URL: https://digitalsignages.github.io/products/06-01-15-6-ultra-narrow-bezel-intelligent-digital-signage/
+- Category: Ultra-narrow Bezel Intelligent Digital Signage
+- Summary: The eellnet 06-01 is a 15.6" ultra-narrow bezel intelligent digital signage featuring a 1920x1080 display, powered by RK3568 / RK3576S, running Android14 Android 13 (RK3588S2) other. Key hardware highlights include 4GB RAM / 64GB storage, RJ45 PoE support, Wi-Fi 6, MIPI 8.0MP Camera camera.
+- Screen Size: 15.6"
+- Panel Type: LCD panel ,TP full lamination process
+- Resolution: 1920x1080
+- Interactive Touch: 10-Point capacitive touch
+- Brightness: 250 cd/m2
+- View Angle: 85/85/85/85(L/R/U/D); 89/89/89/89(L/R/U/D)
+- Contrast Ratio: 1000:1
+- Aspect Ratio: 16:9
+- Camera: MIPI 8.0MP Camera
+- Chipset: RK3568 Quad core cortex A55 RK3576S Quad core cortex A72+Quad core cortex A53 RK3588S2 Quad core cortex A55+Quad core cortex A76
+- System Memory: 4GB
+- Flash Memory: 64GB
+- OS: Android14 Android 13 (RK3588S2) other
+- Communication: Wi-Fi 802.11a/b/g/n/ac/ax(WiFi 6), with Mu-MIMO standard Bluetooth
+- Interface: DC IN, HDMI IN, USB host x2, Type-C, RJ45(POE Optional)
+- Microphone: Standard Quad Mic;Noise Reduction & Echo Cancellation
+- VESA Mount: 75x75mm
+- Speaker: 4Ω×3W×2
+- Power Input: 12V/2A
+- Process: Full Lamination
+- Color: Black/White/Customized Color
+- Product Size (LxWxH): 370×227.9×23.7mm
+
+## 06-02 — 21.5" Ultra-narrow Bezel Intelligent Digital Signage with PoE
+- URL: https://digitalsignages.github.io/products/06-02-21-5-ultra-narrow-bezel-intelligent-digital-signage/
+- Category: Ultra-narrow Bezel Intelligent Digital Signage
+- Summary: The eellnet 06-02 is a 21.5" ultra-narrow bezel intelligent digital signage featuring a 1920x1080 display, powered by RK3568 / RK3576S, running Android 14 Android 13 (RK3588S2). Key hardware highlights include 4GB RAM / 64GB storage, RJ45 PoE support, Wi-Fi 6, MIPI 8.0MP Camera camera.
+- Screen Size: 21.5"
+- Panel Type: LCD panel ,TP full lamination process
+- Resolution: 1920x1080
+- Interactive Touch: 10-Point capacitive touch
+- Brightness: 250 cd/m2
+- View Angle: 89/89/89/89(L/R/U/D)
+- Contrast Ratio: 3000:1
+- Aspect Ratio: 16:9
+- Camera: MIPI 8.0MP Camera
+- Chipset: RK3568 Quad core cortex A55 RK3576S Quad core cortex A72+Quad core cortex A53 RK3588S2 Quad core cortex A55+Quad core cortex A76
+- System Memory: 4GB
+- Flash Memory: 64GB
+- OS: Android 14 Android 13 (RK3588S2),other
+- Communication: Wi-Fi 802.11a/b/g/n/ac/ax(WiFi 6), with Mu-MIMO standard Bluetooth
+- Interface: DC IN, HDMI IN, USB host x2, Type-C, RJ45(POE Optional)
+- Microphone: Standard Quad Mic;Noise Reduction & Echo Cancellation
+- VESA Mount: 75x75mm
+- Speaker: 4Ω×5W×2
+- Power Input: 12V/3A
+- Process: Full Lamination
+- Color: Black/White/Customized Color
+- Product Size (LxWxH): 506.97×305.47×32.2mm
+
+## 06-03 — 23.8" Ultra-narrow Bezel Intelligent Digital Signage with PoE
+- URL: https://digitalsignages.github.io/products/06-03-23-8-ultra-narrow-bezel-intelligent-digital-signage/
+- Category: Ultra-narrow Bezel Intelligent Digital Signage
+- Summary: The eellnet 06-03 is a 23.8" ultra-narrow bezel intelligent digital signage featuring a 1920x1080 display, powered by RK3568 / RK3576S, running Android14 Android 13 (RK3588S2) other. Key hardware highlights include 4GB RAM / 64GB storage, RJ45 PoE support, Wi-Fi 6, MIPI 8.0MP Camera camera.
+- Screen Size: 23.8"
+- Panel Type: LCD panel,TP full lamination process
+- Resolution: 1920x1080
+- Interactive Touch: 10-Point Capacitive touch screen
+- Brightness: 300cdm2
+- View Angle: 89/89/89/89(L/R/U/D)
+- Contrast Ratio: 4000:1
+- Aspect Ratio: 16:9
+- Camera: MIPI 8.0MP Camera
+- Chipset: RK3568 Quad core cortex A55 RK3576S Quad core cortex A72+Quad core cortex A53 RK3588S2 Quad core cortex A55+Quad core cortex A76
+- System Memory: 4GB
+- Flash Memory: 64GB
+- OS: Android14 Android 13 (RK3588S2) other
+- Communication: WiFi IEEE 802.11b/g/n/a/ac/ax (Wi-Fi 6 ) Bluetooth/Ethernet
+- Interface: DC IN, HDMI IN, USB host x2, Type-C, RJ45(POE Optional)
+- Microphone: Standard Quad Mic;Noise Reduction & Echo Cancellation
+- VESA Mount: 100x100mm
+- Speaker: 4Ω×5W×2
+- Power Input: 12V/5A
+- Process: Full Lamination
+- Color: Black/White/Customized Color
+- Product Size (LxWxH): 552.07×333.09×29mm
+
+## 06-04 — 32" Ultra-narrow Bezel Intelligent Digital Signage (FHD / 4K Optional)
+- URL: https://digitalsignages.github.io/products/06-04-32-ultra-narrow-bezel-intelligent-digital-signage/
+- Category: Ultra-narrow Bezel Intelligent Digital Signage
+- Summary: The eellnet 06-04 is a 32" ultra-narrow bezel intelligent digital signage featuring a 1920x1080 / 3840x2160(WF3285T-4K/WF3289T-4K) display, powered by RK3568 / RK3576S, running Android 14 Android 13 (RK3588S2). Key hardware highlights include 4GB RAM / 64GB storage, RJ45 PoE support, Wi-Fi 6, MIPI 8.0MP Camera camera.
+- Screen Size: 32"
+- Panel Type: LCD panel,TP full lamination process
+- Resolution: 1920x1080,3840x2160(WF3285T-4K/WF3289T-4K)
+- Interactive Touch: 10-Point capacitive touch
+- Brightness: 300 cd/m2
+- View Angle: 89/89/89/89(L/R/U/D)
+- Contrast Ratio: 1000:1/3000:1(WF3285T-4K/WF3289T-4K)
+- Aspect Ratio: 16:9
+- Camera: MIPI 8.0MP Camera
+- Chipset: RK3568 Quad core cortex A55 RK3576S Quad core cortex A72+Quad core cortex A53 RK3588S2 Quad core cortex A55+Quad core cortex A76
+- System Memory: 4GB
+- Flash Memory: 64GB
+- OS: Android 14 Android 13 (RK3588S2),other
+- Communication: Wi-Fi 802.11a/b/g/n/ac/ax(WiFi 6), Bluetooth
+- Interface: DC IN, HDMI IN, USB host x2, Type-C, RJ45(POE Optional)
+- Microphone: Standard Quad Mic;Noise Reduction & Echo Cancellation
+- VESA Mount: 100x100mm
+- Speaker: 4Ω×5W×2
+- Power Input: 12V/5A
+- Process: Full Lamination
+- Color: Black/White/Customized Color
+- Product Size (LxWxH): 735.6×436.2×36.5mm
+
+## 07-01 — 14" Interactive Digital Signage with PoE
+- URL: https://digitalsignages.github.io/products/07-01-14-interactive-digital-signage/
+- Category: Interactive Digital Signage
+- Summary: The eellnet 07-01 is a 14" interactive digital signage featuring a 1920x1080 display, powered by RK3576S / RK3588S2, running Android 14. Key hardware highlights include 4GB RAM / 64GB storage, RJ45 PoE support, Wi-Fi 6, Optional External USB type camera(vertical interfacerait , 8.0MP) camera.
+- Screen Size: 14"
+- Panel Type: LCD panel
+- Resolution: 1920x1080
+- Interactive Touch: 10-Point Capacitive touch screen
+- Brightness: 250cdm2
+- View Angle: 85/85/85/85(L/R/U/D)
+- Contrast Ratio: 700:1
+- Aspect Ratio: 16:9
+- Camera: Optional External USB type camera(vertical interfacerait , 8.0MP)
+- Chipset: RK3576S Quad core cortex A53+Quad core cortex A72 RK3588S2 Quad core cortex A55+Quad core cortex A76
+- System Memory: 4GB
+- Flash Memory: 64GB
+- OS: Android 14,other
+- Communication: WiFi 802.11b/g/n/a/ac/ax (wifi 6),with Mu-MIMO standard Bluetooth
+- Interface: DC power input, Type C, USB Host×2, RJ45(POE Optional), HDMI IN
+- Microphone: Standard Dual Mic;Noise Reduction & Echo Cancellation
+- VESA Mount: 100x100mm
+- Speaker: 4Ω×3W×2
+- Power Input: 12V/2A
+- Color: Black/White/Customized Color
+- Product Size (LxWxH): 336.2×209.3×27.6mm
+
+## 07-02 — 21.5" Interactive Digital Signage with PoE
+- URL: https://digitalsignages.github.io/products/07-02-21-5-interactive-digital-signage/
+- Category: Interactive Digital Signage
+- Summary: The eellnet 07-02 is a 21.5" interactive digital signage featuring a 1920x1080 display, powered by RK3576S / RK3588S2, running Android 12(RK3568). Key hardware highlights include 4GB RAM / 64GB storage, RJ45 PoE support, Wi-Fi 6, Optional External USB type camera(vertical interfacerait , 8.0MP) camera.
+- Screen Size: 21.5"
+- Panel Type: LCD panel
+- Resolution: 1920x1080
+- Interactive Touch: 10-Point Capacitive touch screen
+- Brightness: 250cdm2
+- View Angle: 89/89/89/89(L/R/U/D)
+- Contrast Ratio: 3000:1
+- Aspect Ratio: 16:9
+- Camera: Optional External USB type camera(vertical interfacerait , 8.0MP)
+- Chipset: RK3576S Quad core cortex A53+Quad core cortex A72 RK3588S2 Quad core cortex A55+Quad core cortex A76
+- System Memory: 4GB
+- Flash Memory: 64GB
+- OS: Android 12(RK3568),13(RK3588S2),14,other
+- Communication: WiFi 802.11b/g/n/a/ac/ax (wifi 6),with Mu-MIMO standard Bluetooth
+- Interface: DC power input, Type C, USB Host×2, HDMI IN, RJ45(POE Optional)
+- Microphone: Standard Quad Mic;Noise Reduction & Echo Cancellation
+- VESA Mount: 100x100mm
+- Speaker: 4Ω×5W×2
+- Power Input: 12V/3A
+- Color: Black/White/Customized Color
+- Product Size (LxWxH): 512.8×308.9×33.5mm
+
+## 07-03 — 23.8" Interactive Digital Signage with PoE
+- URL: https://digitalsignages.github.io/products/07-03-23-8-interactive-digital-signage/
+- Category: Interactive Digital Signage
+- Summary: The eellnet 07-03 is a 23.8" interactive digital signage featuring a 1920x1080 display, powered by RK3576S / RK3588S2, running Android 12. Key hardware highlights include 4GB RAM / 64GB storage, RJ45 PoE support, Wi-Fi 6, Optional External USB type camera(vertical interfacerait , 8.0MP) camera.
+- Screen Size: 23.8"
+- Panel Type: LCD panel
+- Resolution: 1920x1080
+- Interactive Touch: 10-Point Capacitive touch screen
+- Brightness: 250cdm2
+- View Angle: 89/89/89/89(L/R/U/D)
+- Contrast Ratio: 1000:1
+- Aspect Ratio: 16:9
+- Camera: Optional External USB type camera(vertical interfacerait , 8.0MP)
+- Chipset: RK3576S Quad core cortex A53+Quad core cortex A72 RK3588S2 Quad core cortex A55+Quad core cortex A76
+- System Memory: 4GB
+- Flash Memory: 64GB
+- OS: Android 12,13(RK3588S2),14(RK3576S),other
+- Communication: WiFi 802.11b/g/n/a/ac/ax (wifi 6),with Mu-MIMO standard Bluetooth
+- Interface: DC power input, Type C, USB Host×2, HDMI IN, RJ45(POE Optional)
+- Microphone: Standard Dual Mic;Noise Reduction & Echo Cancellation
+- VESA Mount: 100x100mm
+- Speaker: 4Ω×5W×2
+- Power Input: 12V/4A
+- Color: Black/White/Customized Color
+- Product Size (LxWxH): 549.7×335.7×27.8mm
+
+## 07-04 — 32" Interactive Digital Signage (FHD / 4K Optional)
+- URL: https://digitalsignages.github.io/products/07-04-32-interactive-digital-signage/
+- Category: Interactive Digital Signage
+- Summary: The eellnet 07-04 is a 32" interactive digital signage featuring a 1920x1080 / 3840x2160(NW3295T-4K/NW3295T-4K) display, powered by RK3576S / RK3588S2, running Android 12. Key hardware highlights include 4GB(Optional/8GB) RAM / 32GB(Optional/64GB) storage, RJ45 PoE support, Wi-Fi 6, Optional External USB type camera(vertical interfacerait , 8.0MP) camera.
+- Screen Size: 32"
+- Panel Type: LCD panel
+- Resolution: 1920x1080,3840x2160(NW3295T-4K/NW3295T-4K)
+- Interactive Touch: 10-Point capacitive touch
+- Brightness: 250cdm2
+- View Angle: 89/89/89/89(L/R/U/D)
+- Contrast Ratio: 1200:1,3000:1(NW3295T-4K/NW3295T-4K)
+- Aspect Ratio: 16:9
+- Camera: Optional External USB type camera(vertical interfacerait , 8.0MP)
+- Chipset: RK3576S Quad core cortex A53+Quad core cortex A72 RK3588S2 Quad core cortex A55+Quad core cortex A76
+- System Memory: 4GB(Optional/8GB)
+- Flash Memory: 32GB(Optional/64GB)
+- OS: Android 12,13(RK3588S2),14(RK3576S),other
+- Communication: WiFi 802.11b/g/n/a/ac/ax (wifi 6),with Mu-MIMO standard Bluetooth
+- Interface: DC power input, Type C, USB Host×2, HDMI IN, RJ45(POE Optional)
+- Microphone: Standard Dual Mic;Noise Reduction & Echo Cancellation
+- VESA Mount: 100x100mm
+- Speaker: 4Ω×5W×2
+- Power Input: 12V/5A
+- Color: Black/White/Customized Color
+- Product Size (LxWxH): 733.4×432×37mm
+
+## 07-05 — 8" Interactive Digital Signage
+- URL: https://digitalsignages.github.io/products/07-05-8-interactive-digital-signage/
+- Category: Interactive Digital Signage
+- Summary: The eellnet 07-05 is a 8" interactive digital signage featuring a 1280×800 display, powered by RK3568 / RK3576S, running Android 11(RK3568)/Android 14(RK3576S). Key hardware highlights include 2GB Optional 4GB RAM / 16GB Optional 32GB/64G storage, Wi-Fi 6, 5MP from a conventional perspective camera.
+- Screen Size: 8"
+- Panel Type: LCD panel
+- Resolution: 1280×800
+- Interactive Touch: 5-Point capacitive touch
+- Brightness: 300cd/m2
+- View Angle: 80/80/80/80(L/R/U/D)
+- Contrast Ratio: 1200:1
+- Aspect Ratio: 16:10
+- Camera: 5MP from a conventional perspective
+- Chipset: RK3568 Quad core cortex A55 RK3576S Quad core cortex A72+Quad core cortex A53
+- System Memory: 2GB Optional 4GB
+- Flash Memory: 16GB Optional 32GB/64G
+- OS: Android 11(RK3568)/Android 14(RK3576S)
+- Communication: IEEE 802.11a/b/g/n/ac/ax（Wi-Fi 6）
+- Input/Output: Card slot/USB×2/Type-c/RJ45/Power jack/Earphone
+- VESA Mount: 75×75mm
+- Microphone: Dual microphone
+- Speaker: 8Ω×2W×2
+- Power Input: Adapter 12V/1.5A
+- Color: White/Black
+- Product Size (LxWxH): 212.6×22×148mm
+
+## 07-06 — 10.1" Interactive Digital Signage
+- URL: https://digitalsignages.github.io/products/07-06-10-1-interactive-digital-signage/
+- Category: Interactive Digital Signage
+- Summary: The eellnet 07-06 is a 10.1" interactive digital signage featuring a 1280×800 display, powered by RK3566 / RK3568, running Android 11(RK3566 /RK3568)/Android 14(RK3576S). Key hardware highlights include 2GB Optional 4GB RAM / 16GB Optional 32GB/64G storage, Wi-Fi 6, Routine angle 5.0MP camera.
+- Screen Size: 10.1"
+- Panel Type: LCD panel
+- Resolution: 1280×800
+- Interactive Touch: 10-Point ,Capacitive touch screen
+- Brightness: 250cd/m2/280cd/m2
+- View Angle: 85/85/85/85(L/R/U/D)
+- Contrast Ratio: 800:1/1500:1
+- Aspect Ratio: 16:10
+- Camera: Routine angle 5.0MP
+- Chipset: RK3566/RK3568 Quad core cortex A55 RK3576S Quad core cortex A72+Quad core cortex A53
+- System Memory: 2GB Optional 4GB
+- Flash Memory: 16GB Optional 32GB/64G
+- OS: Android 11(RK3566 /RK3568)/Android 14(RK3576S)
+- Communication: 802.11b/g/n (RK3566) IEEE 802.11a/b/g/n/ac/ax(RK3568/RK3576S)
+- Input/Output: Card slot/USB-A×2/Type-c/RJ45/Power jack/Earphone
+- VESA Mount: 75×75mm
+- Microphone: Single microphone
+- Speaker: 8Ω×2W×2
+- Power Input: Adapter 12V/1.5A
+- Color: White/Black
+- Product Size (LxWxH): 212.6×28.7×178.36mm
+
+## 07-07 — 10.1" Interactive Digital Signage
+- URL: https://digitalsignages.github.io/products/07-07-10-1-interactive-digital-signage/
+- Category: Interactive Digital Signage
+- Summary: The eellnet 07-07 is a 10.1" interactive digital signage featuring a 1280×800 display, powered by RK3568, running Android 11. Key hardware highlights include 2GB Optional 4GB RAM / 16GB Optional 32GB/64G storage, Wi-Fi 6, Routine angle 5.0MP camera.
+- Screen Size: 10.1"
+- Panel Type: LCD panel
+- Resolution: 1280×800
+- Interactive Touch: 10-Point ,Capacitive touch screen
+- Brightness: 250cd/m2
+- View Angle: 85/85/85/85(L/R/U/D)
+- Contrast Ratio: 800:1
+- Aspect Ratio: 16:10
+- Camera: Routine angle 5.0MP
+- Chipset: RK3568 Quad core cortex A55
+- System Memory: 2GB Optional 4GB
+- Flash Memory: 16GB Optional 32GB/64G
+- OS: Android 11
+- Communication: IEEE 802.11a/b/g/n/ac/ax
+- Input/Output: Card slot/USB-A×3/Micro USB/HDMI IN/RJ45/Power jack /Earphone
+- VESA Mount: 75×75mm
+- Microphone: Single microphone
+- Speaker: 8Ω×2W×2
+- Power Input: Adapter 12V/1.5A
+- Color: White/Black
+- Product Size (LxWxH): 255×30×172mm
+
+## 07-08 — 10.95" Interactive Digital Signage
+- URL: https://digitalsignages.github.io/products/07-08-10-95-interactive-digital-signage/
+- Category: Interactive Digital Signage
+- Summary: The eellnet 07-08 is a 10.95" interactive digital signage featuring a 1920×1200 display, powered by RK3576S, running Android 14. Key hardware highlights include 4GB RAM / 64G storage, Wi-Fi 6, Routine angle 5.0MP camera.
+- Screen Size: 10.95"
+- Panel Type: LCD panel
+- Resolution: 1920×1200
+- Interactive Touch: 10-Point ,In cell,Capacitive touch screen
+- Brightness: 280cd/m2
+- View Angle: 80/80/80/80(L/R/U/D)
+- Contrast Ratio: 1500:1
+- Aspect Ratio: 16:10
+- Camera: Routine angle 5.0MP
+- Chipset: RK3576S Quad core cortex A72+Quad core cortex A53
+- System Memory: 4GB
+- Flash Memory: 64G
+- OS: Android 14
+- Communication: IEEE 802.11a/b/g/n/ac/ax（Wi-Fi 6）Bluetooth 5.4
+- Input/Output: TF Slot/Earphone/USB-A×2/RJ45/Type-C/Power jack
+- G-sensor: Support 90 degrees
+- Microphone: Standard Quad Microphone , Support noise reduction and echo cancellation
+- Speaker: 4Ω×2W×2
+- Power Input: Adapter 12V/1.5A
+- Color: White/Black
+- Product Size (LxWxH): 258.2×20.25×169.45mm
+
+## 07-09 — 14" Interactive Digital Signage
+- URL: https://digitalsignages.github.io/products/07-09-14-interactive-digital-signage/
+- Category: Interactive Digital Signage
+- Summary: The eellnet 07-09 is a 14" interactive digital signage featuring a 1920×1080 display, powered by RK3568 / RK3576S, running Android 11(RK3568)/Android 14(RK3576S). Key hardware highlights include 2GB Optional 4GB RAM / 16GB Optional 32GB/64G storage, Wi-Fi 6, Routine angle 5.0MP camera.
+- Screen Size: 14"
+- Panel Type: LCD panel
+- Resolution: 1920×1080
+- Interactive Touch: 10-Point ,Capacitive touch screen
+- Brightness: 250cd/m2
+- View Angle: 85/85/85/85(L/R/U/D)
+- Contrast Ratio: 800:1/1000:1
+- Aspect Ratio: 16:9
+- Camera: Routine angle 5.0MP
+- Chipset: RK3568 Quad core cortex A55 RK3576S Quad core cortex A72+Quad core cortex A53
+- System Memory: 2GB Optional 4GB
+- Flash Memory: 16GB Optional 32GB/64G
+- OS: Android 11(RK3568)/Android 14(RK3576S)
+- Communication: IEEE 802.11a/b/g/n/ac/ax
+- Input/Output: Card slot/USB Device /USB-A×2/Power jack/HDMI/RJ45/Earphone
+- VESA Mount: 100×100mm
+- Microphone: Single microphone
+- Speaker: 8Ω×2W×2
+- Power Input: Adapter 12V/2A
+- Color: White/Black
+- Product Size (LxWxH): 342.7×27.5×220mm
+
+## 07-10 — 15.6" Interactive Digital Signage
+- URL: https://digitalsignages.github.io/products/07-10-15-6-interactive-digital-signage/
+- Category: Interactive Digital Signage
+- Summary: The eellnet 07-10 is a 15.6" interactive digital signage featuring a 1920×1080 display, powered by RK3568 / RK3576S, running Android 11(RK3568)/Android 14(RK3576S). Key hardware highlights include 2GB Optional 4GB RAM / 16GB Optional 32GB/64G storage, Wi-Fi 6, Routine angle 5.0MP camera.
+- Screen Size: 15.6"
+- Panel Type: LCD panel
+- Resolution: 1920×1080
+- Interactive Touch: 10-Point ,Capacitive touch screen
+- Brightness: 250cd/m2
+- View Angle: 85/85/85/85(L/R/U/D)
+- Contrast Ratio: 800:1/1000:1
+- Aspect Ratio: 16:9
+- Camera: Routine angle 5.0MP
+- Chipset: RK3568 Quad core cortex A55 RK3576S Quad core cortex A72+Quad core cortex A53
+- System Memory: 2GB Optional 4GB
+- Flash Memory: 16GB Optional 32GB/64G
+- OS: Android 11(RK3568)/Android 14(RK3576S)
+- Communication: IEEE 802.11a/b/g/n/ac/ax
+- Input/Output: Card slot/Mini USB /USB-A×2/Power jack/HDMI/RJ45/Earphone/Type-C
+- VESA Mount: 100×100mm
+- Microphone: Single microphone
+- Speaker: 8Ω×2W×2
+- Power Input: Adapter 12V/2A
+- Color: White/Black
+- Product Size (LxWxH): 388×27×245mm
+
+## 07-11 — 18.5" / 21.5" Interactive Digital Signage
+- URL: https://digitalsignages.github.io/products/07-11-18-5-21-5-interactive-digital-signage/
+- Category: Interactive Digital Signage
+- Summary: The eellnet 07-11 is a 18.5" / 21.5" interactive digital signage featuring a 1920×1080 display, powered by RK3568 / RK3576S, running Android 11(RK3568)/Android 12(RK3588)/Android 14(RK3576S). Key hardware highlights include 2GB Optional 4GB RAM / 16GB Optional 32GB/64G storage, Wi-Fi 6, Routine angle 5.0MP camera.
+- Screen Size: 18.5"/21.5"
+- Panel Type: LCD HD panel
+- Resolution: 1920×1080
+- Interactive Touch: 10-Point capacitive touch
+- Brightness: 250cd/m2
+- View Angle: 89/89/89/89(L/R/U/D); 85/85/85/85(L/R/U/D)
+- Contrast Ratio: 1200:1/800:1/4000:1
+- Aspect Ratio: 16:9
+- Camera: Routine angle 5.0MP
+- Chipset: RK3568 Quad core cortex A55 RK3576S Quad core cortex A72+Quad core cortex A53 RK3588 Quad core cortex A55+Quad core cortex A76
+- System Memory: 2GB Optional 4GB
+- Flash Memory: 16GB Optional 32GB/64G
+- OS: Android 11(RK3568)/Android 12(RK3588)/Android 14(RK3576S)
+- Communication: IEEE 802.11a/b/g/n/ac/ax Bluetooth
+- Input/Output: Card slot/Mini USB /USB-A×2/Power jack/HDMI/RJ45/Earphone
+- VESA Mount: 75×75mm/100×100mm
+- Microphone: Single microphone
+- Speaker: 8Ω×3W×2
+- Power Input: Adapter 12V/3A
+- Color: White/Black
+- Product Size (LxWxH): 468×37.5×288.3mm/539×39.5×331mm
+
+## 07-12 — 21.5" Interactive Digital Signage
+- URL: https://digitalsignages.github.io/products/07-12-21-5-interactive-digital-signage/
+- Category: Interactive Digital Signage
+- Summary: The eellnet 07-12 is a 21.5" interactive digital signage featuring a 1920×1080 display, powered by RK3568 / RK3576S, running Android 11(RK3568)/Android 12(RK3588)/Android 14(RK3576S). Key hardware highlights include 2GB Optional 4GB/8GB RAM / 16GB Optional 32GB/64G storage, Wi-Fi 6, Routine angle 5.0MP camera.
+- Screen Size: 21.5"
+- Panel Type: LCD HD panel
+- Resolution: 1920×1080
+- Interactive Touch: 10-Point capacitive touch
+- Brightness: 250cd/m2
+- View Angle: 85/85/85/85(L/R/U/D); 89/89/89/89(L/R/U/D)
+- Contrast Ratio: 800:1/4000:1
+- Aspect Ratio: 16:9
+- Camera: Routine angle 5.0MP
+- Chipset: RK3568 Quad core cortex A55 RK3576S Quad core cortex A72+Quad core cortex A53 RK3588 Quad core cortex A55+Quad core cortex A76
+- System Memory: 2GB Optional 4GB/8GB
+- Flash Memory: 16GB Optional 32GB/64G
+- OS: Android 11(RK3568)/Android 12(RK3588)/Android 14(RK3576S)
+- Communication: IEEE 802.11a/b/g/n/ac/ax Bluetooth 5.4/5.2
+- Input/Output: Card slot/Mini USB /USB-A×2/Power jack/HDMI/RJ45/Earphone
+- VESA Mount: 100×100mm
+- Microphone: Single microphone
+- Speaker: 8Ω×2W×2
+- Power Input: Adapter 12V/3A
+- Color: White/Black
+- Product Size (LxWxH): 504.5×19×302mm
+
+## 07-13 — 23.8" / 27" Interactive Digital Signage
+- URL: https://digitalsignages.github.io/products/07-13-23-8-27-interactive-digital-signage/
+- Category: Interactive Digital Signage
+- Summary: The eellnet 07-13 is a 23.8" / 27" interactive digital signage featuring a 1920×1080 display, powered by RK3568 / RK3576S, running Android 11(RK3568)/Android 12(RK3588)/Android 14(RK3576S). Key hardware highlights include 2GB Optional 4GB/8GB RAM / 16GB Optional 32GB/64G storage, Wi-Fi 6, Routine angle 5.0MP camera.
+- Screen Size: 23.8"/27"
+- Panel Type: LCD panel
+- Resolution: 1920×1080
+- Interactive Touch: 10-Point ,Capacitive touch screen
+- Brightness: 250cd/m2
+- View Angle: 85/85/85/85(L/R/U/D); 89/89/89/89(L/R/U/D)
+- Contrast Ratio: 800:1/3000:1
+- Aspect Ratio: 16:9
+- Camera: Routine angle 5.0MP
+- Chipset: RK3568 Quad core cortex A55 RK3576S Quad core cortex A72+Quad core cortex A53 RK3588 Quad core cortex A55+Quad core cortex A76
+- System Memory: 2GB Optional 4GB/8GB
+- Flash Memory: 16GB Optional 32GB/64G
+- OS: Android 11(RK3568)/Android 12(RK3588)/Android 14(RK3576S)
+- Communication: IEEE 802.11a/b/g/n/ac/ax Bluetooth
+- Input/Output: Card slot/Mini USB /USB-A×2/Power jack/HDMI/RJ45/Earphone/Type-C
+- VESA Mount: 100×100mm
+- Microphone: Single microphone
+- Speaker: 8Ω×3W×2
+- Power Input: Adapter 12V/4A
+- Color: White/Black
+- Product Size (LxWxH): 580×32.5×349.2mm/654×32.5×394.2mm
+
+## 07-14 — 32" Interactive Digital Signage
+- URL: https://digitalsignages.github.io/products/07-14-32-interactive-digital-signage/
+- Category: Interactive Digital Signage
+- Summary: The eellnet 07-14 is a 32" interactive digital signage featuring a 1920×1080 display, powered by RK3568 / RK3576S, running Android 11(RK3568)/Android 12(RK3588)/Android 14(RK3576S). Key hardware highlights include 2GB Optional 4GB/8GB RAM / 16GB Optional 32GB/64G storage, Wi-Fi 6, Routine angle 5.0MP camera.
+- Screen Size: 32"
+- Panel Type: LCD HD panel
+- Resolution: 1920×1080
+- Interactive Touch: 10-Point capacitive touch
+- Brightness: 250cd/m2
+- View Angle: 85/85/85/85(L/R/U/D); 89/89/89/89(L/R/U/D)
+- Contrast Ratio: 800:1/3000:1
+- Aspect Ratio: 16:9
+- Camera: Routine angle 5.0MP
+- Chipset: RK3568 Quad core cortex A55 RK3576S Quad core cortex A72+Quad core cortex A53 RK3588 Quad core cortex A55+Quad core cortex A76
+- System Memory: 2GB Optional 4GB/8GB
+- Flash Memory: 16GB Optional 32GB/64G
+- OS: Android 11(RK3568)/Android 12(RK3588)/Android 14(RK3576S)
+- Communication: IEEE 802.11a/b/g/n/ac/ax Bluetooth
+- Input/Output: Card slot/Mini USB /USB-A×2/Power jack/HDMI/RJ45/Earphone
+- VESA Mount: 100×100mm
+- Microphone: Single microphone
+- Speaker: 8Ω×3W×2
+- Power Input: Adapter 12V/4A
+- Color: White/Black
+- Product Size (LxWxH): 654×32.5×394.2mm
+
+## 07-15 — 43" / 55" Interactive Digital Signage
+- URL: https://digitalsignages.github.io/products/07-15-43-55-interactive-digital-signage/
+- Category: Interactive Digital Signage
+- Summary: The eellnet 07-15 is a 43" / 55" interactive digital signage featuring a 1920×1080 display, powered by RK3568 / RK3576S, running Android 11(RK3568)/Android 12(RK3588)/Android 14(RK3576S). Key hardware highlights include 2GB Optional 4GB/8GB RAM / 16GB Optional 32GB/64G storage, Wi-Fi 6, Routine angle 5.0MP camera.
+- Screen Size: 43"/55"
+- Panel Type: LCD HD panel
+- Resolution: 1920×1080
+- Interactive Touch: 10-Point capacitive touch
+- Brightness: 300cd/m2
+- View Angle: 85/85/85/85(L/R/U/D); 89/89/89/89(L/R/U/D)
+- Contrast Ratio: 1200:1
+- Aspect Ratio: 16:9
+- Camera: Routine angle 5.0MP
+- Chipset: RK3568 Quad core cortex A55 RK3576S Quad core cortex A72+Quad core cortex A53 RK3588 Quad core cortex A55+Quad core cortex A76
+- System Memory: 2GB Optional 4GB/8GB
+- Flash Memory: 16GB Optional 32GB/64G
+- OS: Android 11(RK3568)/Android 12(RK3588)/Android 14(RK3576S)
+- Communication: IEEE 802.11a/b/g/n/ac/ax Bluetooth
+- Input/Output: Card slot/Mini USB /USB-A×2/HDMI/RJ45/Earphone/Type-C/AC IN
+- VESA Mount: 400×400mm
+- Microphone: Single microphone
+- Speaker: 8Ω×5W×2
+- Power Input: AC100V-240V input
+- Color: Black
+- Product Size (LxWxH): 995.28×55.6×592.14mm/1263.18×56.50×747.28mm
+
+## 08-01 — 8" Meeting Room Interactive Digital Signage with RGB LED Light Bar
+- URL: https://digitalsignages.github.io/products/08-01-8-meeting-room-interactive-digital-signage-led/
+- Category: Meeting Room Interactive Digital Signage With LED Light Bar
+- Summary: The eellnet 08-01 is a 8" meeting room interactive digital signage with led light bar featuring a 1280×800 display, powered by RK3568 / RK3576S, running Android 11(RK3568)/Android 14(RK3576S). Key hardware highlights include 2GB Optional 4GB RAM / 16GB Optional 32GB/64G storage, RJ45 PoE support, Wi-Fi 6, integrated LED Light bar, RGB, Routine angle 5.0MP camera.
+- Screen Size: 8"
+- Panel Type: LCD HD panel
+- Resolution: 1280×800
+- Interactive Touch: 5-Point capacitive touch
+- Brightness: 320cd/m2
+- View Angle: 80/80/80/80(L/R/U/D)
+- Contrast Ratio: 1200:1
+- Aspect Ratio: 16:10
+- Camera: Routine angle 5.0MP
+- Chipset: RK3568 Quad core cortex A55 RK3576S Quad core cortex A72+Quad core cortex A53
+- System Memory: 2GB Optional 4GB
+- Flash Memory: 16GB Optional 32GB/64G
+- OS: Android 11(RK3568)/Android 14(RK3576S)
+- Communication: IEEE 802.11a/b/g/n/ac/ax Bluetooth
+- Input/Output: TF Slot/Earphone/USB-A×2/RJ45(POE)/Type-C/Power jack
+- VESA Mount: 75x75mm
+- Microphone: Dual microphone
+- Speaker: 8Ω×2W×2
+- LED Light bar: LED Light bar, RGB
+- Power Input: Adapter,12V/1.5A
+- Color: White/Black
+- Product Size (LxWxH): 212.6×21.9×148mm
+
+## 08-02 — 10.1" Meeting Room Interactive Digital Signage with RGB LED Light Bar
+- URL: https://digitalsignages.github.io/products/08-02-10-1-meeting-room-interactive-digital-signage-led/
+- Category: Meeting Room Interactive Digital Signage With LED Light Bar
+- Summary: The eellnet 08-02 is a 10.1" meeting room interactive digital signage with led light bar featuring a 1280×800 display, powered by RK3288 / RK3568, running Android 5.1/8.1/10.0 (RK3288)Android 11(RK3568)/Android 14(RK3576S). Key hardware highlights include 2GB Optional 4GB RAM / 16GB Optional 32GB/64G storage, RJ45 PoE support, Wi-Fi 6, integrated LED Light bar, RGB, Wide-angle 2.0MP with USB type camera.
+- Screen Size: 10.1"
+- Panel Type: LCD panel
+- Resolution: 1280×800
+- Interactive Touch: 10-Point capacitive touch
+- Brightness: 250cd/m2; 280cd/m2
+- View Angle: 85/85/85/85(L/R/U/D)
+- Contrast Ratio: 800:1/1500:1
+- Aspect Ratio: 16:10
+- Camera: Wide-angle 2.0MP with USB type
+- Chipset: RK3288 Quad core cortex A17 RK3568 Quad core cortex A55 RK3576S Quad core cortex A72+Quad core cortex A53
+- System Memory: 2GB Optional 4GB
+- Flash Memory: 16GB Optional 32GB/64G
+- OS: Android 5.1/8.1/10.0 (RK3288)Android 11(RK3568)/Android 14(RK3576S)
+- Communication: IEEE 802.11a/b/g/n(RK3288) IEEE 802.11a/b/g/n/ac/ax(RK3568/RK3576S)
+- Input/Output: SIM Slot/SD/Earphone/USB×2/RJ45(POE)/Micro USB /DC IN/Type-C
+- VESA Mount: 75x75mm
+- Microphone: Single microphone
+- Speaker: 4Ω×3W×2
+- LED Light bar: LED Light bar, RGB
+- Power Input: Adapter,12V/1.5A
+- Color: White/Black
+- Product Size (LxWxH): 255.85×31.7×175.83mm
+
+## 08-03 — 10.1" Meeting Room Interactive Digital Signage with RGB LED Light Bar
+- URL: https://digitalsignages.github.io/products/08-03-10-1-meeting-room-interactive-digital-signage-led/
+- Category: Meeting Room Interactive Digital Signage With LED Light Bar
+- Summary: The eellnet 08-03 is a 10.1" meeting room interactive digital signage with led light bar featuring a 1280×800 display, powered by RK3288 / RK3568, running Android 5.1/8.1/10.0 (RK3288)Android 11(RK3568)/Android 14(RK3576S). Key hardware highlights include 2GB Optional 4GB RAM / 16GB Optional 32GB/64G storage, RJ45 PoE support, Wi-Fi 6, integrated LED Light bar, RGB, Wide-angle 2.0MP with USB type camera.
+- Screen Size: 10.1"
+- Panel Type: LCD panel
+- Resolution: 1280×800
+- Interactive Touch: 10-Point capacitive touch
+- Brightness: 250cd/m2; 280cd/m2
+- View Angle: 85/85/85/85(L/R/U/D)
+- Contrast Ratio: 800:1/1500:1
+- Aspect Ratio: 16:10
+- Camera: Wide-angle 2.0MP with USB type
+- Chipset: RK3288 Quad core cortex A17 RK3568 Quad core cortex A55 RK3576S Quad core cortex A72+Quad core cortex A53
+- System Memory: 2GB Optional 4GB
+- Flash Memory: 16GB Optional 32GB/64G
+- OS: Android 5.1/8.1/10.0 (RK3288)Android 11(RK3568)/Android 14(RK3576S)
+- Communication: IEEE 802.11a/b/g/n(RK3288) IEEE 802.11a/b/g/n/ac/ax(RK3568/RK3576S)
+- Input/Output: SIM Slot/SD/Earphone/USB×2/RJ45(POE)/Micro USB /DC IN/Type-C
+- VESA Mount: 75x75mm
+- Microphone: Single microphone
+- Speaker: 2×2W
+- LED Light bar: LED Light bar, RGB
+- Power Input: Adapter,12V/1.5A
+- Color: White/Black
+- Product Size (LxWxH): 273.3×30.2×189.7mm
+
+## 08-04 — 10.95" Meeting Room Interactive Digital Signage with RGB LED Light Bar
+- URL: https://digitalsignages.github.io/products/08-04-10-95-meeting-room-interactive-digital-signage-led/
+- Category: Meeting Room Interactive Digital Signage With LED Light Bar
+- Summary: The eellnet 08-04 is a 10.95" meeting room interactive digital signage with led light bar featuring a 1920×1200 display, powered by RK3576S, running Android 14. Key hardware highlights include 4GB RAM / 64G storage, RJ45 PoE support, Wi-Fi 6, integrated LED Light bar, RGB, 5.0MP camera.
+- Screen Size: 10.95"
+- Panel Type: LCD panel
+- Resolution: 1920×1200
+- Interactive Touch: 10-Point In cell,Capacitive touch screen
+- Brightness: 280cd/m2
+- View Angle: 80/80/80/80(L/R/U/D)
+- Contrast Ratio: 1500:1
+- Aspect Ratio: 16:10
+- Camera: 5.0MP
+- Chipset: RK3576S Quad core cortex A72+Quad core cortex A53
+- System Memory: 4GB
+- Flash Memory: 64G
+- OS: Android 14
+- Communication: IEEE 802.11a/b/g/n/ac/ax（Wi-Fi 6）
+- Input/Output: TF Slot/Earphone/USB-A×2/RJ45(POE)/Type-C/Power jack
+- G-sensor: Support 90 degrees
+- Microphone: Standard Quad Microphone , Support noise reduction and echo cancellation
+- Speaker: 4Ω×2W×2
+- LED Light bar: LED Light bar, RGB
+- Power Input: Adapter,12V/2A
+- Color: White/Black
+- Product Size (LxWxH): 260.3×22.25×171.45mm
+
+## 08-05 — 10.1" Meeting Room Interactive Digital Signage with RGB LED Light Bar
+- URL: https://digitalsignages.github.io/products/08-05-10-1-meeting-room-interactive-digital-signage-led/
+- Category: Meeting Room Interactive Digital Signage With LED Light Bar
+- Summary: The eellnet 08-05 is a 10.1" meeting room interactive digital signage with led light bar featuring a 1280×800 display, powered by RK3288 / RK3566, running Android 5.1/8.1/10.0 (RK3288); Android 11(RK3568/RK3566); Android 14(RK3576S). Key hardware highlights include 2GB Optional 4GB RAM / 16GB Optional 32GB/64G storage, RJ45 PoE support, Wi-Fi 6, integrated LED Light bar, RGB, Wide-angle 2.0MP with USB type camera.
+- Screen Size: 10.1"
+- Panel Type: LCD panel
+- Resolution: 1280×800
+- Interactive Touch: 10-Point capacitive touch
+- Brightness: 250cd/m2; 280cd/m2
+- View Angle: 85/85/85/85(L/R/U/D)
+- Contrast Ratio: 800:1/1500:1
+- Aspect Ratio: 16:10
+- Camera: Wide-angle 2.0MP with USB type
+- Chipset: RK3288 Quad core cortex A17 RK3566/RK3568 Quad core cortex A55 RK3576S Quad core cortex A72+Quad core cortex A53
+- System Memory: 2GB Optional 4GB
+- Flash Memory: 16GB Optional 32GB/64G
+- OS: Android 5.1/8.1/10.0 (RK3288); Android 11(RK3568/RK3566); Android 14(RK3576S)
+- Communication: IEEE 802.11a/b/g/n/ac(RK3288/RK3566) IEEE 802.11a/b/g/n/ac/ax(RK3568/RK3576S)
+- Input/Output: Card slot/Earphone/USB×2/RJ45(POE)/Micro USB /DC IN/Type-C
+- VESA Mount: 204.5mm
+- Microphone: Single microphone
+- Speaker: 2W×2
+- LED Light bar: LED Light bar, RGB
+- Power Input: Adapter,12V/1.5A
+- Color: White/Black
+- Product Size (LxWxH): 275.36×25×170.36mm
+
+## 08-06 — 10.1" Meeting Room Interactive Digital Signage with RGB LED Light Bar
+- URL: https://digitalsignages.github.io/products/08-06-10-1-meeting-room-interactive-digital-signage-led/
+- Category: Meeting Room Interactive Digital Signage With LED Light Bar
+- Summary: The eellnet 08-06 is a 10.1" meeting room interactive digital signage with led light bar featuring a 1280×800 display, powered by RK3288 / RK3566, running Android 5.1/8.1/10.0 (RK3288); Android 11(RK3568/RK3566); Android 14(RK3576S). Key hardware highlights include 2GB Optional 4GB RAM / 16GB Optional 32GB/64G storage, RJ45 PoE support, Wi-Fi 6, integrated LED Light bar, RGB, Routine angle 5.0MP camera.
+- Screen Size: 10.1"
+- Panel Type: LCD panel
+- Resolution: 1280×800
+- Interactive Touch: 10-Point capacitive touch
+- Brightness: 250cd/m2; 280cd/m2
+- View Angle: 85/85/85/85(L/R/U/D)
+- Contrast Ratio: 800:1/1500:1
+- Aspect Ratio: 16:10
+- Camera: Routine angle 5.0MP
+- Chipset: RK3288 Quad core cortex A17 RK3566/RK3568 Quad core cortex A55 RK3576S Quad core cortex A72+Quad core cortex A53
+- System Memory: 2GB Optional 4GB
+- Flash Memory: 16GB Optional 32GB/64G
+- OS: Android 5.1/8.1/10.0 (RK3288); Android 11(RK3568/RK3566); Android 14(RK3576S)
+- Communication: IEEE 802.11a/b/g/n/ac(RK3288/RK3566) IEEE 802.11a/b/g/n/ac/ax(RK3568/RK3576S)
+- Input/Output: SIM Slot/SD/Earphone/USB×2/RJ45(POE)/Micro USB /DC IN/Type-C
+- VESA Mount: 75x75mm
+- Microphone: Single microphone
+- Speaker: 2×2W
+- LED Light bar: LED Light bar, RGB
+- Power Input: Adapter,12V/1.5A
+- Color: White/Black
+- Product Size (LxWxH): 259.36×28×178.36mm
+
+## 08-07 — 13.3" / 15.6" Meeting Room Interactive Digital Signage with RGB LED Light Bar
+- URL: https://digitalsignages.github.io/products/08-07-13-3-15-6-meeting-room-interactive-digital-signage-led/
+- Category: Meeting Room Interactive Digital Signage With LED Light Bar
+- Summary: The eellnet 08-07 is a 13.3" / 15.6" meeting room interactive digital signage with led light bar featuring a 1920×1080 display, powered by RK3568 / RK3576S, running Android 11(RK3568/RK3566) Android 14(RK3576S). Key hardware highlights include 2GB Optional 4GB RAM / 16GB Optional 32GB/64G storage, RJ45 PoE support, Wi-Fi 6, integrated LED Light bar, RGB, Wide-angle 2.0MP with USB type camera.
+- Screen Size: 13.3"/15.6"
+- Panel Type: LCD panel
+- Resolution: 1920×1080
+- Interactive Touch: 10-Point capacitive touch
+- Brightness: 250cd/m2; 300cd/m2
+- View Angle: 80/80/80/80(L/R/U/D); 85/85/85/85(L/R/U/D)
+- Contrast Ratio: 1500:1/700:1/1000:1
+- Aspect Ratio: 16:9
+- Camera: Wide-angle 2.0MP with USB type
+- Chipset: RK3568 Quad core cortex A55 RK3576S Quad core cortex A72+Quad core cortex A53
+- System Memory: 2GB Optional 4GB
+- Flash Memory: 16GB Optional 32GB/64G
+- OS: Android 11(RK3568/RK3566) Android 14(RK3576S)
+- Communication: IEEE 802.11a/b/g/n/ac/ax
+- Input/Output: Card slot/Earphone/USB×2/RJ45(POE)/Micro USB /DC IN/Type-C
+- VESA Mount: 75x75mm/100x100mm
+- Microphone: Single microphone
+- Speaker: 2W×2
+- LED Light bar: LED Light bar, RGB
+- Power Input: Adapter,12V/1.5A; 12V/2A
+- Color: White/Black
+- Product Size (LxWxH): 348.56×30.2×223.74mm/401.81×30.2×252.91mm
+
+## 08-08 — 13.3" / 15.6" Meeting Room Interactive Digital Signage with RGB LED Light Bar
+- URL: https://digitalsignages.github.io/products/08-08-13-3-15-6-meeting-room-interactive-digital-signage-led/
+- Category: Meeting Room Interactive Digital Signage With LED Light Bar
+- Summary: The eellnet 08-08 is a 13.3" / 15.6" meeting room interactive digital signage with led light bar featuring a 1920×1080 display, powered by RK3568 / RK3576S, running Android 11(RK3568/RK3566) Android 14(RK3576S). Key hardware highlights include 2GB Optional 4GB RAM / 16GB Optional 32GB/64G storage, RJ45 PoE support, Wi-Fi 6, integrated LED Light bar, RGB, 5.0MP with USB type camera.
+- Screen Size: 13.3"15.6"
+- Panel Type: LCD panel
+- Resolution: 1920×1080
+- Interactive Touch: 10-Point Capacitive touch
+- Brightness: 250cd/m2; 300cd/m2
+- View Angle: 80/80/80/80(L/R/U/D); 85/85/85/85(L/R/U/D)
+- Contrast Ratio: 700:1/1000:1/1500:1
+- Aspect Ratio: 16:9
+- Camera: 5.0MP with USB type
+- Chipset: RK3568 Quad core cortex A55 RK3576S Quad core cortex A72+Quad core cortex A53
+- System Memory: 2GB Optional 4GB
+- Flash Memory: 16GB Optional 32GB/64G
+- OS: Android 11(RK3568/RK3566) Android 14(RK3576S)
+- Communication: IEEE 802.11a/b/g/n/ac/ax
+- Input/Output: Card slot/Earphone/USB-A×2/RJ45(POE)/Micro USB /DC IN/Type-C
+- VESA Mount: 75x75mm
+- Microphone: Single microphone
+- Speaker: 3W×2/2W×2
+- LED Light bar: LED Light bar, RGB
+- Power Input: Adapter,12V/2A
+- Color: White/Black
+- Product Size (LxWxH): 333×28.5×225mm/397.4×28.5×256.4mm
+
+## 08-09 — 14" / 15.6" Meeting Room Interactive Digital Signage with RGB LED Light Bar
+- URL: https://digitalsignages.github.io/products/08-09-14-15-6-meeting-room-interactive-digital-signage-led/
+- Category: Meeting Room Interactive Digital Signage With LED Light Bar
+- Summary: The eellnet 08-09 is a 14" / 15.6" meeting room interactive digital signage with led light bar featuring a 1920×1080 display, powered by RK3576S, running Android 14. Key hardware highlights include 4GB RAM / 64G storage, RJ45 PoE support, Wi-Fi 6, integrated LED light bar with RGB and mixed color, 5.0MP with USB type camera.
+- Screen Size: 14"/15.6"
+- Panel Type: LCD panel
+- Resolution: 1920×1080
+- Interactive Touch: 10-Point Capacitive touch screen
+- Brightness: 250cd/m2
+- View Angle: 85/85/85/85(L/R/U/D)
+- Contrast Ratio: 1000:1
+- Aspect Ratio: 16:9
+- Camera: 5.0MP with USB type
+- Chipset: RK3576S Quad core cortex A72+Quad core cortex A53
+- System Memory: 4GB
+- Flash Memory: 64G
+- OS: Android 14
+- Communication: IEEE 802.11a/b/g/n/ac/ax（Wi-Fi 6）
+- Input/Output: RJ45(POE)/USB-A×2/Type-C/HDMI IN/Power Jack
+- G-sensor: Support 90 degrees
+- Microphone: Standard Quad Microphone , Support noise reduction and echo cancellation
+- Speaker: 4Ω×3W×2
+- LED light bar: LED light bar with RGB and mixed color
+- Power Input: Adapter,12V/2A
+- Color: White/Black
+- Product Size (LxWxH): 333×28.5×225mm
+
+## 08-10 — 21.5" Meeting Room Interactive Digital Signage with RGB LED Light Bar
+- URL: https://digitalsignages.github.io/products/08-10-21-5-meeting-room-interactive-digital-signage-led/
+- Category: Meeting Room Interactive Digital Signage With LED Light Bar
+- Summary: The eellnet 08-10 is a 21.5" meeting room interactive digital signage with led light bar featuring a 1080×1920 display, powered by RK3576S, running Android. Key hardware highlights include 4GB RAM / 32GB storage, RJ45 PoE support, Wi-Fi 6, integrated LED Light bar, RGB, 5.0MP camera.
+- Screen Size: 21.5"
+- Panel Type: LCD panel
+- Resolution: 1080×1920
+- Interactive Touch: 10-Point Capacitive touch screen
+- Brightness: 250cd/m2
+- View Angle: 89/89/89/89(L/R/U/D)
+- Contrast Ratio: 3000:1
+- Aspect Ratio: 16:9
+- Camera: 5.0MP
+- Chipset: RK3576S Quad core cortex A72+Quad core cortex A53
+- System Memory: 4GB
+- Flash Memory: 32GB
+- OS: Android
+- Communication: IEEE 802.11a/b/g/n/ac/ax (Wi-Fi 6)
+- Input/Output: RJ45(POE)/USB-A×2/Type-C/HDMI IN/Power Jack
+- G-sensor: Support 90 degree rotation
+- Microphone: Single microphone
+- Speaker: 4Ω×5W×2
+- LED Light bar: LED Light bar, RGB
+- Power Input: Adapter,12V/4.0A
+- Color: White/Black
+- Product Size (LxWxH): 520.6×27.5×312.5mm
+
+## 08-11 — 23.8"–32" Meeting Room Interactive Digital Signage with RGB LED Light Bar
+- URL: https://digitalsignages.github.io/products/08-11-23-8-27-32-meeting-room-interactive-digital-signage-led/
+- Category: Meeting Room Interactive Digital Signage With LED Light Bar
+- Summary: The eellnet 08-11 is a 23.8"–32" meeting room interactive digital signage with led light bar featuring a 1920×1080 display, powered by RK3576S, running Android 14. Key hardware highlights include 4GB RAM / 64G storage, Wi-Fi 6, integrated LED Light bar, RGB and mixed color, 8.0MP camera.
+- Screen Size: 23.8"/27"/32"
+- Panel Type: LCD panel
+- Resolution: 1920×1080
+- Interactive Touch: 10-Point Capacitive touch screen
+- Brightness: 250cd/m2; 300cd/m2
+- View Angle: 89/89/89/89(L/R/U/D)
+- Contrast Ratio: 1000:1/4000:1
+- Aspect Ratio: 16:9
+- Camera: 8.0MP
+- Chipset: RK3576S Quad core cortex A72+Quad core cortex A53
+- System Memory: 4GB
+- Flash Memory: 64G
+- OS: Android 14
+- Communication: IEEE 802.11a/b/g/n/ac/ax（Wi-Fi 6）
+- Input/Output: RJ45/USB-A×2/Type-C/HDMI IN/Power Jack
+- G-sensor: Support 90 degrees
+- Microphone: Standard Quad Microphone , Support noise reduction and echo cancellation
+- Speaker: 4Ω×5W×2
+- LED Light bar: LED Light bar, RGB and mixed color
+- Power Input: Adapter,18V/3A; 18V/5A
+- Color: White/Black
+- Product Size (LxWxH): 578×30.5×347.8mm/647×29.6×385.8mm; 750.2×30.37×444.45mm
+
+## 09-01 — 15.6" L-Type Interactive Digital Signage with Built-in Battery
+- URL: https://digitalsignages.github.io/products/09-01-15-6-l-type-interactive-digital-signage/
+- Category: L-Type Interactive Digital Signage
+- Summary: The eellnet 09-01 is a 15.6" l-type interactive digital signage featuring a 1080×1920 display, powered by RK3576S / RK3588S2, running Android 15/Android 16. Key hardware highlights include 4GB RAM / 64GB storage, Wi-Fi 6, built-in battery (10000mAh), 1300W&4800W (Optional) camera.
+- Screen Size: 15.6"
+- Panel Type: LCD panel
+- Resolution: 1080×1920
+- Interactive Touch: 10-Point ,Full Lamination,Capacitive touch screen
+- Brightness: 250cd/m2
+- View Angle: 85/85/85/85(L/R/U/D)
+- Contrast Ratio: 1000:1
+- Aspect Ratio: 16:9
+- Camera: 1300W&4800W (Optional)
+- Chipset: RK3576S Quad core cortex A72+Quad core cortex A53 RK3588S2 Quad core cortex A76+Quad core cortex A55
+- System Memory: 4GB
+- Flash Memory: 64GB
+- OS: Android 15/Android 16
+- Communication: IEEE 802.11a/b/g/n/ac/ax (Wi-Fi 6 ) Bluetooth 5.4
+- Input/Output: RJ45/USB-A×2/Type-C/Power Jack
+- Battery: 10000mAh
+- Microphone: Standard Quad Microphone , Support noise reduction and echo cancellation
+- Speaker: Box speaker 4Ω5W
+- Power Input: Adapter 12V/3A
+- Color: White/Black
+- Product Size (LxWxH): 222.9×36.94×436.4mm
+
+## 09-02 — 15.6" L-Type Interactive Digital Signage
+- URL: https://digitalsignages.github.io/products/09-02-15-6-l-type-interactive-digital-signage/
+- Category: L-Type Interactive Digital Signage
+- Summary: The eellnet 09-02 is a 15.6" l-type interactive digital signage featuring a 1080×1920 display, powered by RK3576S, running Android 15. Key hardware highlights include 4GB RAM / 64GB storage, Wi-Fi 6, 5.0MP camera.
+- Screen Size: 15.6"
+- Panel Type: LCD panel
+- Resolution: 1080×1920
+- Interactive Touch: 10-Point ,Full Lamination,Capacitive touch screen
+- Brightness: 250cd/m2
+- View Angle: 85/85/85/85(L/R/U/D)
+- Contrast Ratio: 1000:1
+- Aspect Ratio: 16:9
+- Camera: 5.0MP
+- Chipset: RK3576S Quad core cortex A72+Quad core cortex A53
+- System Memory: 4GB
+- Flash Memory: 64GB
+- OS: Android 15
+- Communication: IEEE 802.11a/b/g/n/ac/ax (Wi-Fi 6 ) Bluetooth 5.4
+- Input/Output: RJ45/USB-A×2/Type-C/Power Jack
+- POE/RFID/NFC: Optional
+- Microphone: Standard Quad Microphone , Support noise reduction and echo cancellation
+- Speaker: 4Ω×3W×2
+- Power Input: Adapter 12V/2A
+- Color: White/Black
+- Product Size (LxWxH): 220×173.9×365mm
+
+## 09-03 — 8" / 10.1" L-Type Interactive Digital Signage
+- URL: https://digitalsignages.github.io/products/09-03-8-10-1-l-type-interactive-digital-signage/
+- Category: L-Type Interactive Digital Signage
+- Summary: The eellnet 09-03 is a 8" / 10.1" l-type interactive digital signage featuring a 800×1280 display, powered by RK3568 / RK3576S, running Android 11/13(RK3568); Android 14(RK3576S). Key hardware highlights include 2GB/4GB RAM / 16GB/64GB storage, Wi-Fi 6, 5.0MP camera.
+- Screen Size: 8"/10.1"
+- Panel Type: LCD panel
+- Resolution: 800×1280
+- Interactive Touch: 10-Point ,Capacitive touch screen
+- Brightness: 250cd/m2
+- View Angle: 80/80/80/80(L/R/U/D)
+- Contrast Ratio: 800:1/1200:1
+- Aspect Ratio: 10:16
+- Camera: 5.0MP
+- Chipset: RK3568 Quad core cortex A55 RK3576S Quad core cortex A72+Quad core cortex A53
+- System Memory: 2GB/4GB
+- Flash Memory: 16GB/64GB
+- OS: Android 11/13(RK3568); Android 14(RK3576S)
+- Communication: IEEE 802.11a/b/g/n/ac/ax（Wi-Fi 6） Bluetooth 5.4
+- Input/Output: TF Slot/Earphone/USB-A×2/RJ45/Type-C/Power jack
+- POE/RFID/NFC: Optional
+- Microphone: Standard Quad Microphone , Support noise reduction and echo cancellation
+- Speaker: 2W×2
+- Power Input: Adapter 12V/1.5A
+- Color: White/Black
+- Product Size (LxWxH): 132×104.03×211.8mm/160.20×114.03×255.5mm
+
+## 09-04 — 10.95" L-Type Interactive Digital Signage
+- URL: https://digitalsignages.github.io/products/09-04-10-95-l-type-interactive-digital-signage/
+- Category: L-Type Interactive Digital Signage
+- Summary: The eellnet 09-04 is a 10.95" l-type interactive digital signage featuring a 1200×1920 display, powered by RK3576S, running Android 14. Key hardware highlights include 4GB RAM / 64GB storage, Wi-Fi 6, 5.0MP camera.
+- Screen Size: 10.95"
+- Panel Type: LCD panel
+- Resolution: 1200×1920
+- Interactive Touch: 10-Point ,In cell,Capacitive touch screen
+- Brightness: 280nits
+- View Angle: 80/80/80/80(L/R/U/D)
+- Contrast Ratio: 1500:1
+- Aspect Ratio: 10:16
+- Camera: 5.0MP
+- Chipset: RK3576S Quad core cortex A72+Quad core cortex A53
+- System Memory: 4GB
+- Flash Memory: 64GB
+- OS: Android 14
+- Communication: IEEE 802.11a/b/g/n/ac/ax（Wi-Fi 6） Bluetooth 5.4
+- Input/Output: TF Slot/Earphone/USB-A×2/RJ45/Type-C/Power jack
+- POE/RFID/NFC: Optional
+- Microphone: Standard Quad Microphone , Support noise reduction and echo cancellation
+- Speaker: 2W×2
+- Power Input: Adapter 12V/1.5A
+- Color: White/Black
+- Product Size (LxWxH): 170.45×122×252.44mm
+
+## 09-05 — 8" / 10.1" L-Type Interactive Digital Signage
+- URL: https://digitalsignages.github.io/products/09-05-8-10-1-l-type-interactive-digital-signage/
+- Category: L-Type Interactive Digital Signage
+- Summary: The eellnet 09-05 is a 8" / 10.1" l-type interactive digital signage featuring a 1280×800 display, powered by RK3128 / RK3288, running Android 6.0; Android 8.1/10.0; Android 11/13; Android 14. Key hardware highlights include 1GB/2GB/4GB RAM / 16GB/64GB storage, Wi-Fi 6, Routine angle 2.0MP/5.0MP camera.
+- Screen Size: 8"/10.1"
+- Panel Type: LCD panel
+- Resolution: 1280×800
+- Interactive Touch: 5-Point/10-Point capacitive touch
+- Brightness: 250cd/m2
+- View Angle: 80/80/80/80(L/R/U/D); 85/85/85/85(L/R/U/D)
+- Contrast Ratio: 800:1/1200:1
+- Aspect Ratio: 10:16
+- Camera: Routine angle 2.0MP/5.0MP
+- Chipset: RK3128 Quad core cortex A7 RK3288 Quad core cortex A17 RK3568 Quad core cortex A55 RK3576S Quad core cortex A72+Quad core cortex A53
+- System Memory: 1GB/2GB/4GB
+- Flash Memory: 16GB/64GB
+- OS: Android 6.0; Android 8.1/10.0; Android 11/13; Android 14
+- Communication: 802.11b/g/n(RK3128/RK3288) IEEE 802.11a/b/g/n/ac/ax（Wi-Fi 6）(RK3568/RK3576S)
+- Input/Output: TF Slot/Earphone/USB-A×2/RJ45/Type-C/Power jack
+- NFC: Optional
+- Microphone: Standard single microphone ,Optional dual microphone
+- Speaker: 3W×2/2×1W
+- Power Input: Adapter 12V/1.5A
+- Color: White/Black
+- Product Size (LxWxH): 204.3×103.42×139.44mm/256.58×109.2×185.76mm
+
+## 09-06 — 10.1" L-Type Interactive Digital Signage
+- URL: https://digitalsignages.github.io/products/09-06-10-1-l-type-interactive-digital-signage/
+- Category: L-Type Interactive Digital Signage
+- Summary: The eellnet 09-06 is a 10.1" l-type interactive digital signage featuring a 1280×800 display, powered by RK3568, running Android 11/13. Key hardware highlights include 2GB RAM / 16GB storage, Wi-Fi 6, / camera.
+- Screen Size: 10.1"
+- Panel Type: LCD panel
+- Resolution: 1280×800
+- Interactive Touch: 10-Point capacitive touch
+- Brightness: 250cd/m2
+- View Angle: 85/85/85/85(L/R/U/D)
+- Contrast Ratio: 800:1
+- Aspect Ratio: 16:10
+- Camera: /
+- Chipset: RK3568 Quad core cortex A55
+- System Memory: 2GB
+- Flash Memory: 16GB
+- OS: Android 11/13
+- Communication: IEEE 802.11a/b/g/n/ac/ax（Wi-Fi 6） Bluetooth 5.4
+- Input/Output: RJ45/USB-A×4/HDMI/DC IN/Earphone/TF card slo
+- Microphone: Standard single microphone
+- Speaker: 4Ω×3W×2
+- LED Light bar: /
+- Power Input: Adapter 12V/1.5A
+- Color: White/Black
+- Product Size (LxWxH): 243.18×103.26×162.53mm
+
+## 09-07 — 10.1" L-Type Interactive Digital Signage with RGB LED Bar
+- URL: https://digitalsignages.github.io/products/09-07-10-1-l-type-interactive-digital-signage/
+- Category: L-Type Interactive Digital Signage
+- Summary: The eellnet 09-07 is a 10.1" l-type interactive digital signage featuring a 1280×800 display, powered by RK3568 / RK3576S, running Android 11/13(RK3568); Android 14(RK3576S). Key hardware highlights include 2GB/4GB RAM / 16GB/64GB storage, Wi-Fi 6, integrated LED Light bar, RGB, 5.0MP camera.
+- Screen Size: 10.1"
+- Panel Type: LCD panel
+- Resolution: 1280×800
+- Interactive Touch: 10-Point capacitive touch
+- Brightness: 250cd/m2
+- View Angle: 85/85/85/85(L/R/U/D)
+- Contrast Ratio: 800:1
+- Aspect Ratio: 10:16
+- Camera: 5.0MP
+- Chipset: RK3568 Quad core cortex A55 RK3576S Quad core cortex A72+Quad core cortex A53
+- System Memory: 2GB/4GB
+- Flash Memory: 16GB/64GB
+- OS: Android 11/13(RK3568); Android 14(RK3576S)
+- Communication: IEEE 802.11a/b/g/n/ac/ax（Wi-Fi 6） Bluetooth 5.4
+- Input/Output: TF card slot/Earphone/USB-A×2/RJ45/Type-C/DC IN
+- Microphone: Standard single microphone
+- Speaker: 4Ω×3W×2
+- LED Light bar: LED Light bar, RGB
+- Power Input: Adapter 12V/1.5A
+- Color: White/Black
+- Product Size (LxWxH): 256×109.1×180.2mm
+
+## 09-08 — 10.95" L-Type Interactive Digital Signage
+- URL: https://digitalsignages.github.io/products/09-08-10-95-l-type-interactive-digital-signage/
+- Category: L-Type Interactive Digital Signage
+- Summary: The eellnet 09-08 is a 10.95" l-type interactive digital signage featuring a 1920×1200 display, powered by RK3576S, running Android 14. Key hardware highlights include 4GB RAM / 64GB storage, Wi-Fi 6, 5.0MP camera.
+- Screen Size: 10.95"
+- Panel Type: LCD panel
+- Resolution: 1920×1200
+- Interactive Touch: 10-Point In cell,Capacitive touch screen
+- Brightness: 280cd/m2
+- View Angle: 80/80/80/80(L/R/U/D)
+- Contrast Ratio: 1500:1
+- Aspect Ratio: 16:10
+- Camera: 5.0MP
+- Chipset: RK3576S Quad core cortex A72+Quad core cortex A53
+- System Memory: 4GB
+- Flash Memory: 64GB
+- OS: Android 14
+- Communication: IEEE 802.11a/b/g/n/ac/ax（Wi-Fi 6） Bluetooth 5.4
+- Input/Output: RJ45/USB-A×2/Type-C/DC IN/Earphone/TF card slo
+- Microphone: Standard Quad Microphone , Support noise reduction and echo cancellation
+- Speaker: 4Ω×2W×2
+- Power Input: Adapter 12V/1.5A
+- Color: White/Black
+- Product Size (LxWxH): 257.8×112.4×161.8mm
+
+## 10-01 — 15.6" Desktop Type Interactive Digital Signage
+- URL: https://digitalsignages.github.io/products/10-01-15-6-desktop-type-interactive-digital-signage/
+- Category: Desktop Type Interactive Digital Signage
+- Summary: The eellnet 10-01 is a 15.6" desktop type interactive digital signage featuring a 1920×1080 display, powered by RK3576S, running Android 14. Key hardware highlights include 4GB RAM / 64GB storage, Wi-Fi 6.
+- Screen Size: 15.6"
+- Panel Type: LCD panel
+- Resolution: 1920×1080
+- Interactive Touch: 10-Point, Capacitive touch screen
+- Brightness: 300cd/m2
+- View Angle: 85/85/85/85(L/R/U/D)
+- Contrast Ratio: 1000:1
+- Aspect Ratio: 16:9
+- Chipset: RK3576S Quad core cortex A72+Quad core cortex A53
+- System Memory: 4GB
+- Flash Memory: 64GB
+- OS: Android 14
+- Communication: IEEE 802.11a/b/g/n/ac/ax（Wi-Fi 6） Bluetooth 5.4
+- Input/Output: RJ45/USB-A×2/Type-C/HDMI IN/DC IN
+- Microphone: Standard Quad Microphone , Support noise reduction and echo cancellation
+- Speaker: 2×5W
+- Power Input: Adapter 12V/2A
+- Color: White/Black
+- Product Size (LxWxH): 364.9×73.33×211.25mm
+
+## 10-02 — 8" / 10.1" Desktop Type Interactive Digital Signage
+- URL: https://digitalsignages.github.io/products/10-02-8-10-1-desktop-type-interactive-digital-signage/
+- Category: Desktop Type Interactive Digital Signage
+- Summary: The eellnet 10-02 is a 8" / 10.1" desktop type interactive digital signage featuring a 1280×800 display, powered by RK3576S / RK3568, running Android 14(RK3576S); Android 11/13(RK3568). Key hardware highlights include 2GB/4GB RAM / 16GB/64GB storage, Wi-Fi 6.
+- Screen Size: 8"/10.1"
+- Panel Type: LCD panel
+- Resolution: 1280×800
+- Interactive Touch: 10-Point, Capacitive touch screen
+- Brightness: 250cd/m2
+- View Angle: 80/80/80/80(L/R/U/D); 85/85/85/85(L/R/U/D)
+- Contrast Ratio: 1000:1/800:1
+- Aspect Ratio: 10:16
+- Chipset: RK3576S Quad core cortex A72+Quad core cortex A53 RK3568 Quad core cortex A55
+- System Memory: 2GB/4GB
+- Flash Memory: 16GB/64GB
+- OS: Android 14(RK3576S); Android 11/13(RK3568)
+- Communication: IEEE 802.11a/b/g/n/ac/ax（Wi-Fi 6） Bluetooth 5.4
+- Input/Output: TF Slot/Earphone/USB-A×2/RJ45/Type-C/Power jack
+- Microphone: Standard Quad Microphone , Support noise reduction and echo cancellation
+- Speaker: 2×2W
+- Power Input: Adapter 12V/1.5A
+- Color: White/Black
+- Product Size (LxWxH): 196.11×54.97×129.37mm/236.14×63.25×156.83mm
+
+## 10-03 — 10.1" Desktop Type Interactive Digital Signage
+- URL: https://digitalsignages.github.io/products/10-03-10-1-desktop-type-interactive-digital-signage/
+- Category: Desktop Type Interactive Digital Signage
+- Summary: The eellnet 10-03 is a 10.1" desktop type interactive digital signage featuring a 1280×800 display, powered by RK3288 / RK3568, running Android 8.1/10.0(RK3288); Android 11/13(RK3568). Key hardware highlights include 2GB/4GB RAM / 16GB/optional 32GB/64GB storage, Wi-Fi 6.
+- Screen Size: 10.1"
+- Panel Type: LCD panel
+- Resolution: 1280×800
+- Interactive Touch: 10-Point, Capacitive touch screen
+- Brightness: 250cd/m2
+- View Angle: 85/85/85/85(L/R/U/D)
+- Contrast Ratio: 800:1
+- Aspect Ratio: 16:10
+- Chipset: RK3288 Quad core cortex A17 RK3568 Quad core cortex A55
+- System Memory: 2GB/4GB
+- Flash Memory: 16GB/optional 32GB/64GB
+- OS: Android 8.1/10.0(RK3288); Android 11/13(RK3568)
+- Communication: 802.11b/g/n(RK3288) IEEE 802.11a/b/g/n/ac/ax(RK3568)
+- Input/Output: TF Slot/Earphone/USB-A×2/RJ45/Type-C/Power jack
+- Microphone: Single microphone
+- Speaker: 2×3W
+- Power Input: Adapter 12V/2A
+- Color: White/Black
+- Product Size (LxWxH): 239.29×131.97×162.98mm
+
+## 11-01 — 10.1" / 15.6" Smart Home Control Panel with RGB LED Bar & PoE
+- URL: https://digitalsignages.github.io/products/11-01-10-1-15-6-smart-home-control-panel/
+- Category: Smart Home Control Panel
+- Summary: The eellnet 11-01 is a 10.1" / 15.6" smart home control panel featuring a 1280×800/1920×1080 display, powered by RK3576S, running Android 14. Key hardware highlights include 4GB RAM / 64GB storage, RJ45 PoE support, Wi-Fi 6, integrated RGB, 5.0MP camera.
+- Screen Size: 10.1"/15.6"
+- Panel Type: LCD panel
+- Resolution: 1280×800/1920×1080
+- Interactive Touch: 10-Point Full Lamination,Capacitive touch screen
+- Brightness: 250cd/m2
+- View Angle: 85/85/85/85(L/R/U/D)
+- Contrast Ratio: 800:1/1000:1
+- Aspect Ratio: 16:10
+- Camera: 5.0MP
+- Chipset: RK3576S Quad core cortex A72+Quad core cortex A53
+- System Memory: 4GB
+- Flash Memory: 64GB
+- OS: Android 14
+- Communication: IEEE 802.11a/b/g/n/ac/ax (Wi-Fi 6) Bluetooth 5.3
+- Input/Output: Relay port/I/O port/IR port/RS-485 Serial port/RS-232 Serial port/RJ45(POE)/Type-C/DC IN
+- Speaker: 4Ω×2W×2
+- Temperature and humidity sensor: Support
+- LED light strip: RGB
+- Power Input: Adapter,12V/1.5A; 12V/2A
+- Color: White/Black
+- Product Size (LxWxH): 243.07×38.15×159.67mm/363.25×38.15×394.5mm
+
+## 12-01 — 10.1"–15.6" Medical Interactive Digital Signage with PoE
+- URL: https://digitalsignages.github.io/products/12-01-10-1-13-3-15-6-medical-interactive-digital-signage/
+- Category: Medical Interactive Digital Signage
+- Summary: The eellnet 12-01 is a 10.1"–15.6" medical interactive digital signage featuring a 1280×800/1920×1080 display, powered by RK3568 / RK3576S, running Android 11(RK3568)/Android 16(RK3576S). Key hardware highlights include 2GB Optional 4GB RAM / 16GB Optional 32GB/64GB storage, RJ45 PoE support, Wi-Fi 6, Routine angle 5.0MP camera.
+- Screen Size: 10.1"/13.3"/15.6"
+- Panel Type: LCD panel
+- Resolution: 1280×800/1920×1080
+- Interactive Touch: 10-Point capacitive touch
+- Brightness: 250cd/m2
+- View Angle: 80/80/80/80(L/R/U/D)；85/85/85/85(L/R/U/D)
+- Contrast Ratio: 600:1/800:1/1000:1
+- Aspect Ratio: 16:9/16:10
+- Camera: Routine angle 5.0MP
+- Chipset: RK3568 Quad core cortex A55 RK3576S Quad core cortex A72+Quad core cortex A53
+- System Memory: 2GB Optional 4GB
+- Flash Memory: 16GB Optional 32GB/64GB
+- OS: Android 11(RK3568)/Android 16(RK3576S)
+- Communication: IEEE 802.11a/b/g/n/ac,2.4G/5G(RK3568) IEEE 802.11a/b/g/n/ac/ax (Wi-Fi6)(RK3576S)
+- Input/Output: Type-c/DC IN/RJ45(POE)/Voice control port/USB-A/Serial/Earphone
+- Speaker: 2×3W
+- Light sensor: Support
+- NFC/RFID: Optional
+- Power Input: Adapter,12V/1.5A; 12V/2A
+- Color: White
+- Product Size (LxWxH): 266.11×28.90×184.89mm/337.32×26.6×228.26mm/399.39×28.9×263.54mm
+
+## 13-01 — 15.6" Commercial Touchscreen Monitor
+- URL: https://digitalsignages.github.io/products/13-01-15-6-touchscreen-monitor/
+- Category: Touchscreen Monitor
+- Summary: The eellnet 13-01 is a 15.6" touchscreen monitor featuring a 1920×1080 display, powered by Realtek RTD2555T. Key hardware highlights include Optional,External camera,8.0 MP camera.
+- Screen Size: 15.6"
+- Panel Type: LCD panel
+- Resolution: 1920×1080
+- Interactive Touch: 10-Point Capacitive touch screen
+- Brightness: 400cd/m2
+- View Angle: 89/89/89/89(L/R/U/D)
+- Contrast Ratio: 1000:1
+- Aspect Ratio: 16:9
+- Camera: Optional,External camera,8.0 MP
+- Chipset: Realtek RTD2555T
+- Touch IC: WDT8730A
+- XY Channel: 41×23
+- Input/Output: USB-A/USB-B/Type-C/DP/HDMI IN/Line out/DC IN
+- VESA Mount: 75×75mm
+- Speaker: 4Ω/3W×2
+- Power Input: Adapter,12V/2A
+- Color: Black/White
+- Product Size (LxWxH): 373.01×28.59×222.42mm
+
+## 13-02 — 21.5" / 23.8" Commercial Touchscreen Monitor
+- URL: https://digitalsignages.github.io/products/13-02-21-5-23-8-touchscreen-monitor/
+- Category: Touchscreen Monitor
+- Summary: The eellnet 13-02 is a 21.5" / 23.8" touchscreen monitor featuring a 1920×1080 display, powered by Realtek RTD2555T. Key hardware highlights include Optional,External camera,8.0 MP camera.
+- Screen Size: 21.5"/23.8"
+- Panel Type: LCD panel
+- Resolution: 1920×1080
+- Interactive Touch: 10-Point Capacitive touch screen
+- Brightness: 400cd/m2
+- View Angle: 89/89/89/89(L/R/U/D)
+- Contrast Ratio: 1300:1/3000:1
+- Aspect Ratio: 16:9
+- Camera: Optional,External camera,8.0 MP
+- Chipset: Realtek RTD2555T
+- Touch IC: WDT8752A(21.5")/WDT8761A(23.8")
+- XY Channel: 61×35(21.5")/78×44(23.8")
+- Input/Output: USB-A/USB-B/Type-C/DP/HDMI IN/Line out/DC IN
+- VESA Mount: 75×75mm/100×100mm
+- Speaker: 4Ω5W×2
+- Power Input: Adapter,12V/3A(21.5"); 12V/5A(23.8")
+- Color: Black/White
+- Product Size (LxWxH): 512.72×33×304.64mm/569.22×34.4×338.62mm
+

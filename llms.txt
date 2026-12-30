@@ -1,0 +1,96 @@
+# eellnet — 2026 Commercial Digital Signage Product Catalog
+
+> Official product catalog of Shenzhen GZY Technology Co., Ltd (eellnet), a Shenzhen manufacturer of commercial Android digital signage, meeting room displays with LED light bars, L-type kiosks, POS terminals, smart home control panels, medical displays, and touchscreen monitors.
+
+## Official Links & Contact
+- Catalog Home: https://digitalsignages.github.io/
+- All Products List: https://digitalsignages.github.io/products/
+- 2026 Flipbook Catalogue: https://digitalsignages.github.io/catalogue-book.html
+- Official Website: https://www.eellnet.com/
+- Contact Page: https://www.eellnet.com/contactus
+- Email: info@eellnet.com
+- WhatsApp: https://wa.me/8617757838687 (+86 17757838687)
+- Address: Room 704, Building 14, Jingfa Manufacturing Area, Gushu Community, Xixiang Street, Bao'an District, Shenzhen, Guangdong 518000, China
+
+## Product Index (55 Models Across 13 Categories)
+
+### 01. Android Commercial All-in-One PC (2 models) — https://digitalsignages.github.io/category/android-commercial-all-in-one-pc/
+- [01-01: 10.1" Android Commercial All-in-One PC with Built-in Battery](https://digitalsignages.github.io/products/01-01-10-1-android-commercial-all-in-one-pc/) — 10.1" | 1280×800 | RK3576S | Android 14
+- [01-02: 10.95" Android Commercial All-in-One PC with Built-in Battery](https://digitalsignages.github.io/products/01-02-10-95-android-commercial-all-in-one-pc/) — 10.95" | 1920×1200 | RK3576S | Android 14
+
+### 02. Android Commercial Tablet (2 models) — https://digitalsignages.github.io/category/android-commercial-tablet/
+- [02-01: 10.95" Android Commercial Tablet with Built-in Battery](https://digitalsignages.github.io/products/02-01-10-95-android-commercial-tablet/) — 10.95" | 1920×1200 | MT8781 / RK3576S | Android 16
+- [02-02: 10.95" Android Commercial Tablet with Built-in Battery](https://digitalsignages.github.io/products/02-02-10-95-android-commercial-tablet/) — 10.95" | 1920×1200 | MT8781 / RK3576S | Android 16
+
+### 03. Commercial All-in-One Cash Register (1 models) — https://digitalsignages.github.io/category/commercial-all-in-one-cash-register/
+- [03-01: 15.6"–32" Commercial All-in-One Cash Register](https://digitalsignages.github.io/products/03-01-15-6-21-5-23-8-27-32-commercial-all-in-one-cash-register/) — 15.6"–32" | 1080×1920 | RK3576 | Android 14
+
+### 04. Kitchen Digital Signage (2 models) — https://digitalsignages.github.io/category/kitchen-digital-signage/
+- [04-01: 15.6"–23.8" Kitchen Digital Signage with IP65 Waterproof](https://digitalsignages.github.io/products/04-01-15-6-21-5-23-8-kitchen-digital-signage/) — 15.6"–23.8" | 1920×1080 | RK3576S | Android 14
+- [04-02: 15.6"–23.8" Kitchen Digital Signage with IP65 Waterproof](https://digitalsignages.github.io/products/04-02-15-6-21-5-23-8-kitchen-digital-signage/) — 15.6"–23.8" | 1920×1080 | RK3588S2 | Android 13
+
+### 05. Digital Signage (3 models) — https://digitalsignages.github.io/category/commercial-digital-signage/
+- [05-01: 21.5" Digital Signage with Built-in Battery](https://digitalsignages.github.io/products/05-01-21-5-digital-signage/) — 21.5" | 1080×1920 | RK3399 / RK3576S | Android 12(RK3399)/14(RK3576S),other
+- [05-02: 23.8" Digital Signage with Built-in Battery](https://digitalsignages.github.io/products/05-02-23-8-digital-signage/) — 23.8" | 1920x1080 | RK3576S / RK3588S2 | Android 13(RK3588S2)/14(RK3576S),other
+- [05-03: 32" Digital Signage (FHD / 4K Optional)](https://digitalsignages.github.io/products/05-03-32-digital-signage/) — 32" | 1920x1080,3480x2160 (SW3295T-4K/SW3299T-4K) | RK3399 / RK3576S | Android 12(RK3399)/13(RK3588S2)/14(RK3576S),other
+
+### 06. Ultra-narrow Bezel Intelligent Digital Signage (4 models) — https://digitalsignages.github.io/category/ultra-narrow-bezel-digital-signage/
+- [06-01: 15.6" Ultra-narrow Bezel Intelligent Digital Signage with PoE](https://digitalsignages.github.io/products/06-01-15-6-ultra-narrow-bezel-intelligent-digital-signage/) — 15.6" | 1920x1080 | RK3568 / RK3576S | Android14 Android 13 (RK3588S2) other
+- [06-02: 21.5" Ultra-narrow Bezel Intelligent Digital Signage with PoE](https://digitalsignages.github.io/products/06-02-21-5-ultra-narrow-bezel-intelligent-digital-signage/) — 21.5" | 1920x1080 | RK3568 / RK3576S | Android 14 Android 13 (RK3588S2),other
+- [06-03: 23.8" Ultra-narrow Bezel Intelligent Digital Signage with PoE](https://digitalsignages.github.io/products/06-03-23-8-ultra-narrow-bezel-intelligent-digital-signage/) — 23.8" | 1920x1080 | RK3568 / RK3576S | Android14 Android 13 (RK3588S2) other
+- [06-04: 32" Ultra-narrow Bezel Intelligent Digital Signage (FHD / 4K Optional)](https://digitalsignages.github.io/products/06-04-32-ultra-narrow-bezel-intelligent-digital-signage/) — 32" | 1920x1080,3840x2160(WF3285T-4K/WF3289T-4K) | RK3568 / RK3576S | Android 14 Android 13 (RK3588S2),other
+
+### 07. Interactive Digital Signage (15 models) — https://digitalsignages.github.io/category/interactive-digital-signage/
+- [07-01: 14" Interactive Digital Signage with PoE](https://digitalsignages.github.io/products/07-01-14-interactive-digital-signage/) — 14" | 1920x1080 | RK3576S / RK3588S2 | Android 14,other
+- [07-02: 21.5" Interactive Digital Signage with PoE](https://digitalsignages.github.io/products/07-02-21-5-interactive-digital-signage/) — 21.5" | 1920x1080 | RK3576S / RK3588S2 | Android 12(RK3568),13(RK3588S2),14,other
+- [07-03: 23.8" Interactive Digital Signage with PoE](https://digitalsignages.github.io/products/07-03-23-8-interactive-digital-signage/) — 23.8" | 1920x1080 | RK3576S / RK3588S2 | Android 12,13(RK3588S2),14(RK3576S),other
+- [07-04: 32" Interactive Digital Signage (FHD / 4K Optional)](https://digitalsignages.github.io/products/07-04-32-interactive-digital-signage/) — 32" | 1920x1080,3840x2160(NW3295T-4K/NW3295T-4K) | RK3576S / RK3588S2 | Android 12,13(RK3588S2),14(RK3576S),other
+- [07-05: 8" Interactive Digital Signage](https://digitalsignages.github.io/products/07-05-8-interactive-digital-signage/) — 8" | 1280×800 | RK3568 / RK3576S | Android 11(RK3568)/Android 14(RK3576S)
+- [07-06: 10.1" Interactive Digital Signage](https://digitalsignages.github.io/products/07-06-10-1-interactive-digital-signage/) — 10.1" | 1280×800 | RK3566 / RK3568 | Android 11(RK3566 /RK3568)/Android 14(RK3576S)
+- [07-07: 10.1" Interactive Digital Signage](https://digitalsignages.github.io/products/07-07-10-1-interactive-digital-signage/) — 10.1" | 1280×800 | RK3568 | Android 11
+- [07-08: 10.95" Interactive Digital Signage](https://digitalsignages.github.io/products/07-08-10-95-interactive-digital-signage/) — 10.95" | 1920×1200 | RK3576S | Android 14
+- [07-09: 14" Interactive Digital Signage](https://digitalsignages.github.io/products/07-09-14-interactive-digital-signage/) — 14" | 1920×1080 | RK3568 / RK3576S | Android 11(RK3568)/Android 14(RK3576S)
+- [07-10: 15.6" Interactive Digital Signage](https://digitalsignages.github.io/products/07-10-15-6-interactive-digital-signage/) — 15.6" | 1920×1080 | RK3568 / RK3576S | Android 11(RK3568)/Android 14(RK3576S)
+- [07-11: 18.5" / 21.5" Interactive Digital Signage](https://digitalsignages.github.io/products/07-11-18-5-21-5-interactive-digital-signage/) — 18.5" / 21.5" | 1920×1080 | RK3568 / RK3576S | Android 11(RK3568)/Android 12(RK3588)/Android 14(RK3576S)
+- [07-12: 21.5" Interactive Digital Signage](https://digitalsignages.github.io/products/07-12-21-5-interactive-digital-signage/) — 21.5" | 1920×1080 | RK3568 / RK3576S | Android 11(RK3568)/Android 12(RK3588)/Android 14(RK3576S)
+- [07-13: 23.8" / 27" Interactive Digital Signage](https://digitalsignages.github.io/products/07-13-23-8-27-interactive-digital-signage/) — 23.8" / 27" | 1920×1080 | RK3568 / RK3576S | Android 11(RK3568)/Android 12(RK3588)/Android 14(RK3576S)
+- [07-14: 32" Interactive Digital Signage](https://digitalsignages.github.io/products/07-14-32-interactive-digital-signage/) — 32" | 1920×1080 | RK3568 / RK3576S | Android 11(RK3568)/Android 12(RK3588)/Android 14(RK3576S)
+- [07-15: 43" / 55" Interactive Digital Signage](https://digitalsignages.github.io/products/07-15-43-55-interactive-digital-signage/) — 43" / 55" | 1920×1080 | RK3568 / RK3576S | Android 11(RK3568)/Android 12(RK3588)/Android 14(RK3576S)
+
+### 08. Meeting Room Interactive Digital Signage With LED Light Bar (11 models) — https://digitalsignages.github.io/category/meeting-room-digital-signage-led/
+- [08-01: 8" Meeting Room Interactive Digital Signage with RGB LED Light Bar](https://digitalsignages.github.io/products/08-01-8-meeting-room-interactive-digital-signage-led/) — 8" | 1280×800 | RK3568 / RK3576S | Android 11(RK3568)/Android 14(RK3576S)
+- [08-02: 10.1" Meeting Room Interactive Digital Signage with RGB LED Light Bar](https://digitalsignages.github.io/products/08-02-10-1-meeting-room-interactive-digital-signage-led/) — 10.1" | 1280×800 | RK3288 / RK3568 | Android 5.1/8.1/10.0 (RK3288)Android 11(RK3568)/Android 14(RK3576S)
+- [08-03: 10.1" Meeting Room Interactive Digital Signage with RGB LED Light Bar](https://digitalsignages.github.io/products/08-03-10-1-meeting-room-interactive-digital-signage-led/) — 10.1" | 1280×800 | RK3288 / RK3568 | Android 5.1/8.1/10.0 (RK3288)Android 11(RK3568)/Android 14(RK3576S)
+- [08-04: 10.95" Meeting Room Interactive Digital Signage with RGB LED Light Bar](https://digitalsignages.github.io/products/08-04-10-95-meeting-room-interactive-digital-signage-led/) — 10.95" | 1920×1200 | RK3576S | Android 14
+- [08-05: 10.1" Meeting Room Interactive Digital Signage with RGB LED Light Bar](https://digitalsignages.github.io/products/08-05-10-1-meeting-room-interactive-digital-signage-led/) — 10.1" | 1280×800 | RK3288 / RK3566 | Android 5.1/8.1/10.0 (RK3288); Android 11(RK3568/RK3566); Android 14(RK3576S)
+- [08-06: 10.1" Meeting Room Interactive Digital Signage with RGB LED Light Bar](https://digitalsignages.github.io/products/08-06-10-1-meeting-room-interactive-digital-signage-led/) — 10.1" | 1280×800 | RK3288 / RK3566 | Android 5.1/8.1/10.0 (RK3288); Android 11(RK3568/RK3566); Android 14(RK3576S)
+- [08-07: 13.3" / 15.6" Meeting Room Interactive Digital Signage with RGB LED Light Bar](https://digitalsignages.github.io/products/08-07-13-3-15-6-meeting-room-interactive-digital-signage-led/) — 13.3" / 15.6" | 1920×1080 | RK3568 / RK3576S | Android 11(RK3568/RK3566) Android 14(RK3576S)
+- [08-08: 13.3" / 15.6" Meeting Room Interactive Digital Signage with RGB LED Light Bar](https://digitalsignages.github.io/products/08-08-13-3-15-6-meeting-room-interactive-digital-signage-led/) — 13.3" / 15.6" | 1920×1080 | RK3568 / RK3576S | Android 11(RK3568/RK3566) Android 14(RK3576S)
+- [08-09: 14" / 15.6" Meeting Room Interactive Digital Signage with RGB LED Light Bar](https://digitalsignages.github.io/products/08-09-14-15-6-meeting-room-interactive-digital-signage-led/) — 14" / 15.6" | 1920×1080 | RK3576S | Android 14
+- [08-10: 21.5" Meeting Room Interactive Digital Signage with RGB LED Light Bar](https://digitalsignages.github.io/products/08-10-21-5-meeting-room-interactive-digital-signage-led/) — 21.5" | 1080×1920 | RK3576S | Android
+- [08-11: 23.8"–32" Meeting Room Interactive Digital Signage with RGB LED Light Bar](https://digitalsignages.github.io/products/08-11-23-8-27-32-meeting-room-interactive-digital-signage-led/) — 23.8"–32" | 1920×1080 | RK3576S | Android 14
+
+### 09. L-Type Interactive Digital Signage (8 models) — https://digitalsignages.github.io/category/l-type-interactive-digital-signage/
+- [09-01: 15.6" L-Type Interactive Digital Signage with Built-in Battery](https://digitalsignages.github.io/products/09-01-15-6-l-type-interactive-digital-signage/) — 15.6" | 1080×1920 | RK3576S / RK3588S2 | Android 15/Android 16
+- [09-02: 15.6" L-Type Interactive Digital Signage](https://digitalsignages.github.io/products/09-02-15-6-l-type-interactive-digital-signage/) — 15.6" | 1080×1920 | RK3576S | Android 15
+- [09-03: 8" / 10.1" L-Type Interactive Digital Signage](https://digitalsignages.github.io/products/09-03-8-10-1-l-type-interactive-digital-signage/) — 8" / 10.1" | 800×1280 | RK3568 / RK3576S | Android 11/13(RK3568); Android 14(RK3576S)
+- [09-04: 10.95" L-Type Interactive Digital Signage](https://digitalsignages.github.io/products/09-04-10-95-l-type-interactive-digital-signage/) — 10.95" | 1200×1920 | RK3576S | Android 14
+- [09-05: 8" / 10.1" L-Type Interactive Digital Signage](https://digitalsignages.github.io/products/09-05-8-10-1-l-type-interactive-digital-signage/) — 8" / 10.1" | 1280×800 | RK3128 / RK3288 | Android 6.0; Android 8.1/10.0; Android 11/13; Android 14
+- [09-06: 10.1" L-Type Interactive Digital Signage](https://digitalsignages.github.io/products/09-06-10-1-l-type-interactive-digital-signage/) — 10.1" | 1280×800 | RK3568 | Android 11/13
+- [09-07: 10.1" L-Type Interactive Digital Signage with RGB LED Bar](https://digitalsignages.github.io/products/09-07-10-1-l-type-interactive-digital-signage/) — 10.1" | 1280×800 | RK3568 / RK3576S | Android 11/13(RK3568); Android 14(RK3576S)
+- [09-08: 10.95" L-Type Interactive Digital Signage](https://digitalsignages.github.io/products/09-08-10-95-l-type-interactive-digital-signage/) — 10.95" | 1920×1200 | RK3576S | Android 14
+
+### 10. Desktop Type Interactive Digital Signage (3 models) — https://digitalsignages.github.io/category/desktop-interactive-digital-signage/
+- [10-01: 15.6" Desktop Type Interactive Digital Signage](https://digitalsignages.github.io/products/10-01-15-6-desktop-type-interactive-digital-signage/) — 15.6" | 1920×1080 | RK3576S | Android 14
+- [10-02: 8" / 10.1" Desktop Type Interactive Digital Signage](https://digitalsignages.github.io/products/10-02-8-10-1-desktop-type-interactive-digital-signage/) — 8" / 10.1" | 1280×800 | RK3576S / RK3568 | Android 14(RK3576S); Android 11/13(RK3568)
+- [10-03: 10.1" Desktop Type Interactive Digital Signage](https://digitalsignages.github.io/products/10-03-10-1-desktop-type-interactive-digital-signage/) — 10.1" | 1280×800 | RK3288 / RK3568 | Android 8.1/10.0(RK3288); Android 11/13(RK3568)
+
+### 11. Smart Home Control Panel (1 models) — https://digitalsignages.github.io/category/smart-home-control-panel/
+- [11-01: 10.1" / 15.6" Smart Home Control Panel with RGB LED Bar & PoE](https://digitalsignages.github.io/products/11-01-10-1-15-6-smart-home-control-panel/) — 10.1" / 15.6" | 1280×800/1920×1080 | RK3576S | Android 14
+
+### 12. Medical Interactive Digital Signage (1 models) — https://digitalsignages.github.io/category/medical-interactive-digital-signage/
+- [12-01: 10.1"–15.6" Medical Interactive Digital Signage with PoE](https://digitalsignages.github.io/products/12-01-10-1-13-3-15-6-medical-interactive-digital-signage/) — 10.1"–15.6" | 1280×800/1920×1080 | RK3568 / RK3576S | Android 11(RK3568)/Android 16(RK3576S)
+
+### 13. Touchscreen Monitor (2 models) — https://digitalsignages.github.io/category/commercial-touchscreen-monitor/
+- [13-01: 15.6" Commercial Touchscreen Monitor](https://digitalsignages.github.io/products/13-01-15-6-touchscreen-monitor/) — 15.6" | 1920×1080 | Realtek RTD2555T | Monitor
+- [13-02: 21.5" / 23.8" Commercial Touchscreen Monitor](https://digitalsignages.github.io/products/13-02-21-5-23-8-touchscreen-monitor/) — 21.5" / 23.8" | 1920×1080 | Realtek RTD2555T | Monitor
