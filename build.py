@@ -711,7 +711,7 @@ def html_shell(
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="{prefix}assets/styles.css?v=2">{ld_html}
+<link rel="stylesheet" href="{prefix}assets/styles.css?v=3">{ld_html}
 </head>
 <body>
 {body_html}
