@@ -94,3 +94,10 @@
 ### 13. Touchscreen Monitor (2 models) — https://digitalsignages.github.io/category/commercial-touchscreen-monitor/
 - [13-01: 15.6" Commercial Touchscreen Monitor](https://digitalsignages.github.io/products/13-01-15-6-touchscreen-monitor/) — 15.6" | 1920×1080 | Realtek RTD2555T | Monitor
 - [13-02: 21.5" / 23.8" Commercial Touchscreen Monitor](https://digitalsignages.github.io/products/13-02-21-5-23-8-touchscreen-monitor/) — 21.5" / 23.8" | 1920×1080 | Realtek RTD2555T | Monitor
+
+## Engineering Field Guides (5 Guides) — https://digitalsignages.github.io/guides/
+- [How Many Nits Do Commercial Digital Signage Displays Actually Need?](https://digitalsignages.github.io/guides/commercial-display-nits/) — Match 250–3,000+ nits to indoor, retail, window-facing, and outdoor lighting — plus why high-Tni panels and anti-glare haze matter just as much as raw brightness.
+- [Consumer TV vs. Commercial Digital Signage Panel: When Is Each Worth It?](https://digitalsignages.github.io/guides/consumer-tv-vs-commercial-display/) — Engineering breakdown of 16/7–24/7 duty cycles, portrait mounting thermal risks, power-cut auto-recovery, and total cost of ownership.
+- [How to Vet an Overseas Digital Signage Manufacturer (6-Point Checklist)](https://digitalsignages.github.io/guides/vet-overseas-signage-factory/) — From 1-unit sample validation and LCD panel datasheets to 24–48h burn-in stress tests, verifiable CE/FCC reports, and firmware watchdog checks.
+- [Android 9 vs. Android 14 & The "Fake 4K" Signage Player Trap](https://digitalsignages.github.io/guides/android-signage-os-and-true-4k/) — Why newer Android builds sometimes break signage CMS apps, and how to verify true 4K UI/video output across RK3568, RK3576S, and RK3588S2 players.
+- [Commercial Display Spec Matrix: Retail, QSR, Hotels & Healthcare](https://digitalsignages.github.io/guides/industry-deployment-spec-matrix/) — Recommended screen sizes, nits tiers, PoE/touch features, and mounting rules for retail counters, QSR menu boards, hotel lobbies, and hospitals.

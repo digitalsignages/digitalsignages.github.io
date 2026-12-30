@@ -10,6 +10,7 @@ import re
 import urllib.parse
 from datetime import date
 from pathlib import Path
+from guides_data import GUIDES
 
 ROOT = Path(__file__).resolve().parent
 DATA_PATH = ROOT / "data" / "products.json"
@@ -593,6 +594,7 @@ def render_header(prefix: str, active: str = "") -> str:
     <nav class="site-nav" aria-label="Primary navigation">
       <a href="{prefix}index.html" class="{'active' if active == 'home' else ''}">Home</a>
       <a href="{prefix}products/index.html" class="{'active' if active == 'products' else ''}">All Products</a>
+      <a href="{prefix}guides/index.html" class="{'active' if active == 'guides' else ''}">Guides</a>
       <a href="{prefix}catalogue-book.html">Flipbook Catalogue</a>
       <a href="{esc(COMPANY_WEBSITE)}" target="_blank" rel="noopener">Contact</a>
     </nav>
@@ -659,6 +661,7 @@ def render_footer(prefix: str, cats: list) -> str:
           <li><a href="mailto:{CONTACT_EMAIL}">Email: {CONTACT_EMAIL}</a></li>
           <li><a href="{esc(wa_link)}" target="_blank" rel="noopener">WhatsApp: {PHONE_DISPLAY}</a></li>
           <li><a href="{esc(COMPANY_WEBSITE)}" target="_blank" rel="noopener">Website: eellnet.com/contactus</a></li>
+          <li><a href="{prefix}guides/index.html">Engineering Field Guides</a></li>
           <li><a href="{prefix}catalogue-book.html">2026 Flipbook Catalogue</a></li>
           <li><a href="{prefix}llms.txt">AI Index (llms.txt)</a></li>
         </ul>
@@ -1468,6 +1471,24 @@ def main() -> None:
   </section>
 
   <section class="section" style="padding-top:12px">
+    <div class="section-head">
+      <div>
+        <h2>Engineering Field Guides</h2>
+        <p>Practical B2B hardware selection guides on brightness (nits), commercial vs. consumer panels, Android 4K players, and factory vetting.</p>
+      </div>
+      <a class="btn btn-outline btn-sm" href="guides/index.html">View All {len(GUIDES)} Guides &rarr;</a>
+    </div>
+    <div class="guide-grid">{"".join(f'''<article class="guide-card">
+      <a href="guides/{g['slug']}/"><img src="{g['image']}" alt="{esc(g['image_alt'])}" loading="lazy"></a>
+      <div class="guide-card-body">
+        <span class="guide-tag">{esc(g['tag'])}</span>
+        <h3><a href="guides/{g['slug']}/">{esc(g['title'])}</a></h3>
+        <p>{esc(g['short_desc'])}</p>
+      </div>
+    </article>''' for g in GUIDES[:3])}</div>
+  </section>
+
+  <section class="section" style="padding-top:12px">
     <div class="feature-grid">
       <div class="feature-card">
         <div class="feature-num">OEM / ODM</div>
@@ -1500,6 +1521,115 @@ def main() -> None:
         json_ld_blocks=[org_ld, website_ld],
     )
     (ROOT / "index.html").write_text(home_html, encoding="utf-8")
+
+    # ---------- 3.5. Generate Engineering Field Guides (/guides/ and /guides/<slug>/) ----------
+    guides_dir = ROOT / "guides"
+    guides_dir.mkdir(parents=True, exist_ok=True)
+
+    guide_cards_all = "".join(
+        f"""<article class="guide-card">
+      <a href="{g['slug']}/"><img src="../{g['image']}" alt="{esc(g['image_alt'])}" loading="lazy"></a>
+      <div class="guide-card-body">
+        <span class="guide-tag">{esc(g['tag'])}</span>
+        <h3><a href="{g['slug']}/">{esc(g['title'])}</a></h3>
+        <p>{esc(g['short_desc'])}</p>
+      </div>
+    </article>"""
+        for g in GUIDES
+    )
+    guides_index_body = f"""{render_header("../", "guides")}
+<main class="container">
+  <section class="section">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow" style="color:var(--blue);font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase">B2B Hardware Knowledge Base</span>
+        <h1 style="margin:6px 0 8px">Digital Signage Engineering Field Guides</h1>
+        <p>Vendor-practical hardware guides answering real commercial display, brightness, Android player, and overseas sourcing questions.</p>
+      </div>
+    </div>
+    <div class="guide-grid">{guide_cards_all}</div>
+  </section>
+</main>
+{render_cta_band("eellnet Digital Signage Engineering Guides")}
+{render_footer("../", cats)}"""
+
+    (guides_dir / "index.html").write_text(
+        html_shell(
+            title=f"Digital Signage Engineering Field Guides | {BRAND}",
+            description="Practical B2B commercial digital signage hardware guides: nits brightness, consumer TV vs commercial displays, Android 4K players, factory vetting, and vertical specs.",
+            canonical=f"{SITE_URL}/guides/",
+            prefix="../",
+            body_html=guides_index_body,
+            og_image=f"{SITE_URL}/img/guides/nits-guide.png",
+        ),
+        encoding="utf-8",
+    )
+    sitemap_urls.append((f"{SITE_URL}/guides/", "0.85", "weekly"))
+    llms_lines.append("")
+    llms_lines.append(f"## Engineering Field Guides ({len(GUIDES)} Guides) — {SITE_URL}/guides/")
+
+    for g in GUIDES:
+        gdir = guides_dir / g["slug"]
+        gdir.mkdir(parents=True, exist_ok=True)
+        gurl = f"{SITE_URL}/guides/{g['slug']}/"
+        sitemap_urls.append((gurl, "0.80", "monthly"))
+        llms_lines.append(f"- [{g['title']}]({gurl}) — {g['short_desc']}")
+
+        faq_html = "".join(
+            f'<div class="guide-faq"><h3>{esc(q)}</h3><p>{esc(a)}</p></div>'
+            for q, a in g["faqs"]
+        )
+        related_html = "".join(
+            f'<a href="../../products/{pslug}/">{esc(plabel)} &rarr;</a>'
+            for pslug, plabel in g["related_products"]
+        )
+        faq_ld = {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
+                for q, a in g["faqs"]
+            ],
+        }
+        article_ld = {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": g["title"],
+            "description": g["short_desc"],
+            "image": f"{SITE_URL}/{g['image']}",
+            "dateModified": TODAY,
+            "author": {"@type": "Organization", "name": f"{BRAND} ({LEGAL_NAME})"},
+            "publisher": {"@type": "Organization", "name": BRAND, "url": f"{SITE_URL}/"},
+        }
+        gbody = f"""{render_header("../../", "guides")}
+<main class="container">
+  <article class="guide-article">
+    <div class="guide-meta"><a href="../index.html">&larr; All Engineering Guides</a><span>&middot;</span><span>{esc(g['tag'])}</span><span>&middot;</span><span>{esc(g['reading_time'])}</span><span>&middot;</span><span>Updated {TODAY}</span></div>
+    <h1>{esc(g['title'])}</h1>
+    <figure class="guide-hero-fig"><img src="../../{g['image']}" alt="{esc(g['image_alt'])}"></figure>
+    {g['body_html']}
+    <h2>Recommended {BRAND} Hardware Models</h2>
+    <div class="guide-related">{related_html}</div>
+    <h2>Frequently Asked Questions</h2>
+    {faq_html}
+  </article>
+</main>
+{render_cta_band(g['title'])}
+{render_footer("../../", cats)}"""
+
+        (gdir / "index.html").write_text(
+            html_shell(
+                title=f"{g['title']} | {BRAND}",
+                description=g["short_desc"],
+                canonical=gurl,
+                prefix="../../",
+                body_html=gbody,
+                og_image=f"{SITE_URL}/{g['image']}",
+                og_type="article",
+                json_ld_blocks=[article_ld, faq_ld],
+            ),
+            encoding="utf-8",
+        )
 
     # ---------- 4. Generate sitemap.xml, robots.txt, llms.txt, llms-full.txt ----------
     sitemap_entries = "\n".join(
