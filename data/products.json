@@ -77,6 +77,36 @@
       "cn": "触控显示器",
       "en": "Touchscreen monitor",
       "n": 2
+    },
+    {
+      "no": 14,
+      "cn": "电子纸数字标牌",
+      "en": "E-Paper Digital Signage",
+      "n": 10
+    },
+    {
+      "no": 15,
+      "cn": "电子纸数码相框",
+      "en": "E-Paper Digital Photo Frame",
+      "n": 1
+    },
+    {
+      "no": 16,
+      "cn": "电子纸交互白板",
+      "en": "E-Paper Interactive Whiteboard",
+      "n": 1
+    },
+    {
+      "no": 17,
+      "cn": "电子纸显示器",
+      "en": "E-Paper Monitor",
+      "n": 2
+    },
+    {
+      "no": 18,
+      "cn": "电子纸记事本",
+      "en": "E-Paper Notebook",
+      "n": 3
     }
   ],
   "products": [
@@ -8244,6 +8274,1860 @@
         ]
       ],
       "new": false
+    },
+    {
+      "id": "EPC1330",
+      "cat": 14,
+      "cn": "电子纸数字标牌",
+      "en": "E-Paper Digital Signage",
+      "cp": 7,
+      "size": "13.3",
+      "sizes": [
+        "13.3"
+      ],
+      "main": "ep-epc1330-p1.jpg",
+      "acc": [],
+      "media": [],
+      "keys": [
+        [
+          "Screen Size",
+          "13.3\" Spectra 6"
+        ],
+        [
+          "Resolution",
+          "1200 × 1600"
+        ],
+        [
+          "Platform",
+          "Cortex-A55 / Android 11"
+        ],
+        [
+          "Power",
+          "DC / Battery / Solar"
+        ]
+      ],
+      "spec": [
+        [
+          "Model",
+          "",
+          "EPC1330"
+        ],
+        [
+          "Series",
+          "",
+          "EPC Color Series"
+        ],
+        [
+          "Screen Size",
+          "",
+          "13.3\""
+        ],
+        [
+          "Panel Type",
+          "",
+          "E Ink Spectra 6"
+        ],
+        [
+          "Resolution",
+          "",
+          "1200 × 1600"
+        ],
+        [
+          "Chipset",
+          "",
+          "Cortex-A55, Quad-Core"
+        ],
+        [
+          "System Memory",
+          "",
+          "2GB LPDDR4"
+        ],
+        [
+          "Flash Memory",
+          "",
+          "32GB eMMC"
+        ],
+        [
+          "Communication",
+          "",
+          "2.4G/5G Wi-Fi, Bluetooth (4G LTE optional)"
+        ],
+        [
+          "OS",
+          "",
+          "Android 11"
+        ],
+        [
+          "Power Input",
+          "",
+          "DC IN, Built-in Battery, Solar"
+        ],
+        [
+          "Operating Temperature",
+          "",
+          "0 – 50 °C"
+        ],
+        [
+          "Product Size (LxWxH)",
+          "",
+          "255 × 320 mm (thickness not specified in source sheet)"
+        ],
+        [
+          "Weight",
+          "",
+          "≤1 kg"
+        ],
+        [
+          "Material",
+          "",
+          "Metal Housing"
+        ],
+        [
+          "Waterproof rating",
+          "",
+          "IP54 (optional)"
+        ]
+      ],
+      "new": true,
+      "epaper": true,
+      "series": "EPC Color Series"
+    },
+    {
+      "id": "EPC1330B",
+      "cat": 14,
+      "cn": "电子纸数字标牌",
+      "en": "E-Paper Digital Signage",
+      "cp": 9,
+      "size": "13.3",
+      "sizes": [
+        "13.3"
+      ],
+      "main": "ep-epc1330b-p1.jpg",
+      "acc": [],
+      "media": [],
+      "keys": [
+        [
+          "Screen Size",
+          "13.3\" Mono"
+        ],
+        [
+          "Resolution",
+          "1200 × 1600"
+        ],
+        [
+          "Platform",
+          "Cortex-A35 / Android 8.1"
+        ],
+        [
+          "Power",
+          "DC / Battery / Solar"
+        ]
+      ],
+      "spec": [
+        [
+          "Model",
+          "",
+          "EPC1330B"
+        ],
+        [
+          "Series",
+          "",
+          "EPC Outdoor Series"
+        ],
+        [
+          "Screen Size",
+          "",
+          "13.3\""
+        ],
+        [
+          "Panel Type",
+          "",
+          "E Ink Monochrome"
+        ],
+        [
+          "Resolution",
+          "",
+          "1200 × 1600"
+        ],
+        [
+          "Chipset",
+          "",
+          "Cortex-A35, Quad-Core"
+        ],
+        [
+          "System Memory",
+          "",
+          "2GB LPDDR4"
+        ],
+        [
+          "Flash Memory",
+          "",
+          "32GB eMMC"
+        ],
+        [
+          "Communication",
+          "",
+          "2.4G/5G Wi-Fi, Bluetooth (4G LTE optional)"
+        ],
+        [
+          "OS",
+          "",
+          "Android 8.1"
+        ],
+        [
+          "Power Input",
+          "",
+          "DC IN, Built-in Battery, Solar"
+        ],
+        [
+          "Operating Temperature",
+          "",
+          "-15 – 50 °C"
+        ],
+        [
+          "Product Size (LxWxH)",
+          "",
+          "306 × 238 × 13 mm"
+        ],
+        [
+          "Weight",
+          "",
+          "1.6 kg"
+        ],
+        [
+          "Material",
+          "",
+          "Metal Housing"
+        ],
+        [
+          "Waterproof rating",
+          "",
+          "IP54 (optional)"
+        ]
+      ],
+      "new": true,
+      "epaper": true,
+      "series": "EPC Outdoor Series"
+    },
+    {
+      "id": "EPC2530",
+      "cat": 14,
+      "cn": "电子纸数字标牌",
+      "en": "E-Paper Digital Signage",
+      "cp": 7,
+      "size": "25.3",
+      "sizes": [
+        "25.3"
+      ],
+      "main": "ep-epc2530-p1.jpg",
+      "acc": [],
+      "media": [],
+      "keys": [
+        [
+          "Screen Size",
+          "25.3\" Spectra 6"
+        ],
+        [
+          "Resolution",
+          "3200 × 1800"
+        ],
+        [
+          "Platform",
+          "Cortex-A55 / Android 11"
+        ],
+        [
+          "Power",
+          "DC / Battery / Solar"
+        ]
+      ],
+      "spec": [
+        [
+          "Model",
+          "",
+          "EPC2530"
+        ],
+        [
+          "Series",
+          "",
+          "EPC Color Series"
+        ],
+        [
+          "Screen Size",
+          "",
+          "25.3\""
+        ],
+        [
+          "Panel Type",
+          "",
+          "E Ink Spectra 6"
+        ],
+        [
+          "Resolution",
+          "",
+          "3200 × 1800"
+        ],
+        [
+          "Chipset",
+          "",
+          "Cortex-A55, Quad-Core"
+        ],
+        [
+          "System Memory",
+          "",
+          "2GB LPDDR4"
+        ],
+        [
+          "Flash Memory",
+          "",
+          "32GB eMMC"
+        ],
+        [
+          "Communication",
+          "",
+          "2.4G/5G Wi-Fi, Bluetooth (4G LTE optional)"
+        ],
+        [
+          "OS",
+          "",
+          "Android 11"
+        ],
+        [
+          "Power Input",
+          "",
+          "DC IN, Built-in Battery, Solar"
+        ],
+        [
+          "Operating Temperature",
+          "",
+          "0 – 50 °C"
+        ],
+        [
+          "Product Size (LxWxH)",
+          "",
+          "604 × 359 × 24 mm"
+        ],
+        [
+          "Weight",
+          "",
+          "3.4 kg"
+        ],
+        [
+          "Material",
+          "",
+          "Metal Housing"
+        ],
+        [
+          "Waterproof rating",
+          "",
+          "IP54 (optional)"
+        ]
+      ],
+      "new": true,
+      "epaper": true,
+      "series": "EPC Color Series"
+    },
+    {
+      "id": "EPC2530K",
+      "cat": 14,
+      "cn": "电子纸数字标牌",
+      "en": "E-Paper Digital Signage",
+      "cp": 7,
+      "size": "25.3",
+      "sizes": [
+        "25.3"
+      ],
+      "main": "ep-epc2530k-p1.jpg",
+      "acc": [],
+      "media": [],
+      "keys": [
+        [
+          "Screen Size",
+          "25.3\" Kaleido Plus"
+        ],
+        [
+          "Resolution",
+          "3200 × 1800"
+        ],
+        [
+          "Platform",
+          "Cortex-A55 / Android 11"
+        ],
+        [
+          "Power",
+          "DC / Battery / Solar"
+        ]
+      ],
+      "spec": [
+        [
+          "Model",
+          "",
+          "EPC2530K"
+        ],
+        [
+          "Series",
+          "",
+          "EPC Color Series"
+        ],
+        [
+          "Screen Size",
+          "",
+          "25.3\""
+        ],
+        [
+          "Panel Type",
+          "",
+          "E Ink Kaleido Plus"
+        ],
+        [
+          "Resolution",
+          "",
+          "3200 × 1800"
+        ],
+        [
+          "Chipset",
+          "",
+          "Cortex-A55, Quad-Core"
+        ],
+        [
+          "System Memory",
+          "",
+          "2GB LPDDR4"
+        ],
+        [
+          "Flash Memory",
+          "",
+          "32GB eMMC"
+        ],
+        [
+          "Communication",
+          "",
+          "2.4G/5G Wi-Fi, Bluetooth (4G LTE optional)"
+        ],
+        [
+          "OS",
+          "",
+          "Android 11"
+        ],
+        [
+          "Power Input",
+          "",
+          "DC IN, Built-in Battery, Solar"
+        ],
+        [
+          "Operating Temperature",
+          "",
+          "0 – 50 °C"
+        ],
+        [
+          "Product Size (LxWxH)",
+          "",
+          "604 × 359 × 24 mm"
+        ],
+        [
+          "Weight",
+          "",
+          "3.4 kg"
+        ],
+        [
+          "Material",
+          "",
+          "Metal Housing"
+        ],
+        [
+          "Waterproof rating",
+          "",
+          "IP54 (optional)"
+        ]
+      ],
+      "new": true,
+      "epaper": true,
+      "series": "EPC Color Series"
+    },
+    {
+      "id": "EPC2800",
+      "cat": 14,
+      "cn": "电子纸数字标牌",
+      "en": "E-Paper Digital Signage",
+      "cp": 8,
+      "size": "28",
+      "sizes": [
+        "28"
+      ],
+      "main": "ep-epc2800-p1.jpg",
+      "acc": [],
+      "media": [],
+      "keys": [
+        [
+          "Screen Size",
+          "28\" Color"
+        ],
+        [
+          "Resolution",
+          "3840 × 1080"
+        ],
+        [
+          "Platform",
+          "Cortex-A55 / Android 11"
+        ],
+        [
+          "Power",
+          "DC / Battery / Solar"
+        ]
+      ],
+      "spec": [
+        [
+          "Model",
+          "",
+          "EPC2800"
+        ],
+        [
+          "Series",
+          "",
+          "EPC Color Series"
+        ],
+        [
+          "Screen Size",
+          "",
+          "28\""
+        ],
+        [
+          "Panel Type",
+          "",
+          "E Ink Color"
+        ],
+        [
+          "Resolution",
+          "",
+          "3840 × 1080"
+        ],
+        [
+          "Chipset",
+          "",
+          "Cortex-A55, Quad-Core"
+        ],
+        [
+          "System Memory",
+          "",
+          "2GB LPDDR4"
+        ],
+        [
+          "Flash Memory",
+          "",
+          "32GB eMMC"
+        ],
+        [
+          "Communication",
+          "",
+          "2.4G/5G Wi-Fi, Bluetooth (4G LTE optional)"
+        ],
+        [
+          "OS",
+          "",
+          "Android 11"
+        ],
+        [
+          "Power Input",
+          "",
+          "DC IN, Built-in Battery, Solar"
+        ],
+        [
+          "Operating Temperature",
+          "",
+          "0 – 50 °C"
+        ],
+        [
+          "Product Size (LxWxH)",
+          "",
+          "709 × 218 × 26 mm"
+        ],
+        [
+          "Weight",
+          "",
+          "≤4.2 kg"
+        ],
+        [
+          "Material",
+          "",
+          "Metal Housing"
+        ],
+        [
+          "Waterproof rating",
+          "",
+          "IP54 (optional)"
+        ]
+      ],
+      "new": true,
+      "epaper": true,
+      "series": "EPC Color Series"
+    },
+    {
+      "id": "EPC2800B",
+      "cat": 14,
+      "cn": "电子纸数字标牌",
+      "en": "E-Paper Digital Signage",
+      "cp": 9,
+      "size": "28",
+      "sizes": [
+        "28"
+      ],
+      "main": "ep-epc2800b-p1.jpg",
+      "acc": [],
+      "media": [],
+      "keys": [
+        [
+          "Screen Size",
+          "28\" Mono"
+        ],
+        [
+          "Resolution",
+          "3840 × 1080"
+        ],
+        [
+          "Platform",
+          "Cortex-A55 / Android 11"
+        ],
+        [
+          "Power",
+          "DC / Battery / Solar"
+        ]
+      ],
+      "spec": [
+        [
+          "Model",
+          "",
+          "EPC2800B"
+        ],
+        [
+          "Series",
+          "",
+          "EPC Outdoor Series"
+        ],
+        [
+          "Screen Size",
+          "",
+          "28\""
+        ],
+        [
+          "Panel Type",
+          "",
+          "E Ink Monochrome"
+        ],
+        [
+          "Resolution",
+          "",
+          "3840 × 1080"
+        ],
+        [
+          "Chipset",
+          "",
+          "Cortex-A55, Quad-Core"
+        ],
+        [
+          "System Memory",
+          "",
+          "2GB LPDDR4"
+        ],
+        [
+          "Flash Memory",
+          "",
+          "32GB eMMC"
+        ],
+        [
+          "Communication",
+          "",
+          "2.4G/5G Wi-Fi, Bluetooth (4G LTE optional)"
+        ],
+        [
+          "OS",
+          "",
+          "Android 11"
+        ],
+        [
+          "Power Input",
+          "",
+          "DC IN, Built-in Battery, Solar"
+        ],
+        [
+          "Operating Temperature",
+          "",
+          "-10 – 50 °C"
+        ],
+        [
+          "Product Size (LxWxH)",
+          "",
+          "709 × 218 × 38 mm"
+        ],
+        [
+          "Weight",
+          "",
+          "≤8 kg"
+        ],
+        [
+          "Material",
+          "",
+          "Metal Housing"
+        ],
+        [
+          "Waterproof rating",
+          "",
+          "IP54 (optional)"
+        ]
+      ],
+      "new": true,
+      "epaper": true,
+      "series": "EPC Outdoor Series"
+    },
+    {
+      "id": "EPC2850",
+      "cat": 14,
+      "cn": "电子纸数字标牌",
+      "en": "E-Paper Digital Signage",
+      "cp": 7,
+      "size": "28.5",
+      "sizes": [
+        "28.5"
+      ],
+      "main": "ep-epc2850-p1.jpg",
+      "acc": [],
+      "media": [],
+      "keys": [
+        [
+          "Screen Size",
+          "28.5\" Spectra 6"
+        ],
+        [
+          "Resolution",
+          "3060 × 2160"
+        ],
+        [
+          "Platform",
+          "Cortex-A55 / Android 11"
+        ],
+        [
+          "Power",
+          "DC / Battery / Solar"
+        ]
+      ],
+      "spec": [
+        [
+          "Model",
+          "",
+          "EPC2850"
+        ],
+        [
+          "Series",
+          "",
+          "EPC Color Series"
+        ],
+        [
+          "Screen Size",
+          "",
+          "28.5\""
+        ],
+        [
+          "Panel Type",
+          "",
+          "E Ink Spectra 6"
+        ],
+        [
+          "Resolution",
+          "",
+          "3060 × 2160"
+        ],
+        [
+          "Chipset",
+          "",
+          "Cortex-A55, Quad-Core"
+        ],
+        [
+          "System Memory",
+          "",
+          "2GB LPDDR4"
+        ],
+        [
+          "Flash Memory",
+          "",
+          "32GB eMMC"
+        ],
+        [
+          "Communication",
+          "",
+          "2.4G/5G Wi-Fi, Bluetooth (4G LTE optional)"
+        ],
+        [
+          "OS",
+          "",
+          "Android 11"
+        ],
+        [
+          "Power Input",
+          "",
+          "DC IN, Built-in Battery, Solar"
+        ],
+        [
+          "Operating Temperature",
+          "",
+          "0 – 50 °C"
+        ],
+        [
+          "Product Size (LxWxH)",
+          "",
+          "460 × 638 × 26.4 mm (26.4 mm max)"
+        ],
+        [
+          "Weight",
+          "",
+          "≤5.3 kg"
+        ],
+        [
+          "Material",
+          "",
+          "Metal Housing"
+        ],
+        [
+          "Waterproof rating",
+          "",
+          "IP54 (optional)"
+        ]
+      ],
+      "new": true,
+      "epaper": true,
+      "series": "EPC Color Series"
+    },
+    {
+      "id": "EPC3120",
+      "cat": 14,
+      "cn": "电子纸数字标牌",
+      "en": "E-Paper Digital Signage",
+      "cp": 8,
+      "size": "31.2",
+      "sizes": [
+        "31.2"
+      ],
+      "main": "ep-epc3120-p1.jpg",
+      "acc": [],
+      "media": [],
+      "keys": [
+        [
+          "Screen Size",
+          "31.2\" Full Color"
+        ],
+        [
+          "Resolution",
+          "2560 × 1440"
+        ],
+        [
+          "Platform",
+          "Cortex-A55 / Android 11"
+        ],
+        [
+          "Power",
+          "DC / Battery / Solar"
+        ]
+      ],
+      "spec": [
+        [
+          "Model",
+          "",
+          "EPC3120"
+        ],
+        [
+          "Series",
+          "",
+          "EPC Color Series"
+        ],
+        [
+          "Screen Size",
+          "",
+          "31.2\""
+        ],
+        [
+          "Panel Type",
+          "",
+          "OED Full Color"
+        ],
+        [
+          "Resolution",
+          "",
+          "2560 × 1440"
+        ],
+        [
+          "Chipset",
+          "",
+          "Cortex-A55, Quad-Core"
+        ],
+        [
+          "System Memory",
+          "",
+          "2GB LPDDR4"
+        ],
+        [
+          "Flash Memory",
+          "",
+          "32GB eMMC"
+        ],
+        [
+          "Communication",
+          "",
+          "2.4G/5G Wi-Fi, Bluetooth (4G LTE optional)"
+        ],
+        [
+          "OS",
+          "",
+          "Android 11"
+        ],
+        [
+          "Power Input",
+          "",
+          "DC IN, Built-in Battery, Solar"
+        ],
+        [
+          "Operating Temperature",
+          "",
+          "-15 – 50 °C"
+        ],
+        [
+          "Product Size (LxWxH)",
+          "",
+          "843 × 560 × 36 mm"
+        ],
+        [
+          "Weight",
+          "",
+          "≤7 kg"
+        ],
+        [
+          "Material",
+          "",
+          "Metal Housing"
+        ],
+        [
+          "Waterproof rating",
+          "",
+          "IP54 (optional)"
+        ]
+      ],
+      "new": true,
+      "epaper": true,
+      "series": "EPC Color Series"
+    },
+    {
+      "id": "EPC3200",
+      "cat": 14,
+      "cn": "电子纸数字标牌",
+      "en": "E-Paper Digital Signage",
+      "cp": 8,
+      "size": "31.5",
+      "sizes": [
+        "31.5"
+      ],
+      "main": "ep-epc3200-p1.jpg",
+      "acc": [],
+      "media": [],
+      "keys": [
+        [
+          "Screen Size",
+          "31.5\" Full Color"
+        ],
+        [
+          "Resolution",
+          "2560 × 1440"
+        ],
+        [
+          "Platform",
+          "Cortex-A55 / Android 11"
+        ],
+        [
+          "Power",
+          "DC / Battery / Solar"
+        ]
+      ],
+      "spec": [
+        [
+          "Model",
+          "",
+          "EPC3200"
+        ],
+        [
+          "Series",
+          "",
+          "EPC Color Series"
+        ],
+        [
+          "Screen Size",
+          "",
+          "31.5\""
+        ],
+        [
+          "Panel Type",
+          "",
+          "E Ink Full Color"
+        ],
+        [
+          "Resolution",
+          "",
+          "2560 × 1440"
+        ],
+        [
+          "Chipset",
+          "",
+          "Cortex-A55, Quad-Core"
+        ],
+        [
+          "System Memory",
+          "",
+          "2GB LPDDR4"
+        ],
+        [
+          "Flash Memory",
+          "",
+          "32GB eMMC"
+        ],
+        [
+          "Communication",
+          "",
+          "2.4G/5G Wi-Fi, Bluetooth (4G LTE optional)"
+        ],
+        [
+          "OS",
+          "",
+          "Android 11"
+        ],
+        [
+          "Power Input",
+          "",
+          "DC IN, Built-in Battery, Solar"
+        ],
+        [
+          "Operating Temperature",
+          "",
+          "0 – 50 °C"
+        ],
+        [
+          "Product Size (LxWxH)",
+          "",
+          "843 × 560 × 36 mm"
+        ],
+        [
+          "Weight",
+          "",
+          "≤7 kg"
+        ],
+        [
+          "Material",
+          "",
+          "Metal Housing"
+        ],
+        [
+          "Waterproof rating",
+          "",
+          "IP54 (optional)"
+        ]
+      ],
+      "new": true,
+      "epaper": true,
+      "series": "EPC Color Series"
+    },
+    {
+      "id": "EPC3200B",
+      "cat": 14,
+      "cn": "电子纸数字标牌",
+      "en": "E-Paper Digital Signage",
+      "cp": 9,
+      "size": "32",
+      "sizes": [
+        "32"
+      ],
+      "main": "ep-epc3200b-p1.jpg",
+      "acc": [],
+      "media": [],
+      "keys": [
+        [
+          "Screen Size",
+          "32\" Mono"
+        ],
+        [
+          "Resolution",
+          "2560 × 1440"
+        ],
+        [
+          "Platform",
+          "Cortex-A55 / Android 11"
+        ],
+        [
+          "Power",
+          "DC / Battery / Solar"
+        ]
+      ],
+      "spec": [
+        [
+          "Model",
+          "",
+          "EPC3200B"
+        ],
+        [
+          "Series",
+          "",
+          "EPC Outdoor Series"
+        ],
+        [
+          "Screen Size",
+          "",
+          "32\""
+        ],
+        [
+          "Panel Type",
+          "",
+          "E Ink Monochrome"
+        ],
+        [
+          "Resolution",
+          "",
+          "2560 × 1440"
+        ],
+        [
+          "Chipset",
+          "",
+          "Cortex-A55, Quad-Core"
+        ],
+        [
+          "System Memory",
+          "",
+          "2GB LPDDR4"
+        ],
+        [
+          "Flash Memory",
+          "",
+          "32GB eMMC"
+        ],
+        [
+          "Communication",
+          "",
+          "2.4G/5G Wi-Fi, Bluetooth (4G LTE optional)"
+        ],
+        [
+          "OS",
+          "",
+          "Android 11"
+        ],
+        [
+          "Power Input",
+          "",
+          "DC IN, Built-in Battery, Solar"
+        ],
+        [
+          "Operating Temperature",
+          "",
+          "-10 – 50 °C"
+        ],
+        [
+          "Product Size (LxWxH)",
+          "",
+          "843 × 560 × 96 mm"
+        ],
+        [
+          "Weight",
+          "",
+          "≤6 kg"
+        ],
+        [
+          "Material",
+          "",
+          "Metal Housing"
+        ],
+        [
+          "Waterproof rating",
+          "",
+          "IP54 (optional)"
+        ]
+      ],
+      "new": true,
+      "epaper": true,
+      "series": "EPC Outdoor Series"
+    },
+    {
+      "id": "EPC1000",
+      "cat": 15,
+      "cn": "电子纸数码相框",
+      "en": "E-Paper Digital Photo Frame",
+      "cp": 10,
+      "size": "10",
+      "sizes": [
+        "10"
+      ],
+      "main": "ep-epc1000-p1.jpg",
+      "acc": [],
+      "media": [],
+      "keys": [
+        [
+          "Screen Size",
+          "10\" E Ink E6"
+        ],
+        [
+          "Resolution",
+          "1600 × 1200 (200 PPI)"
+        ],
+        [
+          "Battery Life",
+          "Up to 12 Months"
+        ],
+        [
+          "Connectivity",
+          "2.4G Wi-Fi / BLE 4.0"
+        ]
+      ],
+      "spec": [
+        [
+          "Model",
+          "",
+          "EPC1000"
+        ],
+        [
+          "Screen Size",
+          "",
+          "10\""
+        ],
+        [
+          "Panel Type",
+          "",
+          "E Ink E6 Color"
+        ],
+        [
+          "Resolution",
+          "",
+          "1600 × 1200"
+        ],
+        [
+          "Pixel Density",
+          "",
+          "200 PPI"
+        ],
+        [
+          "Communication",
+          "",
+          "2.4G Wi-Fi, BLE 4.0"
+        ],
+        [
+          "Battery",
+          "",
+          "2500 mA Li-ion (unit per source datasheet; confirm mAh rating)"
+        ],
+        [
+          "Battery Life",
+          "",
+          "12 months (based on 2 refreshes per day)"
+        ],
+        [
+          "Material",
+          "",
+          "Metal Housing"
+        ],
+        [
+          "Operating Temperature",
+          "",
+          "0 – 50 °C"
+        ]
+      ],
+      "new": true,
+      "epaper": true,
+      "series": "E-Paper Frame Series"
+    },
+    {
+      "id": "IWB4200",
+      "cat": 16,
+      "cn": "电子纸交互白板",
+      "en": "E-Paper Interactive Whiteboard",
+      "cp": 12,
+      "size": "42",
+      "sizes": [
+        "42"
+      ],
+      "main": "ep-iwb4200-p1.jpg",
+      "acc": [],
+      "media": [],
+      "keys": [
+        [
+          "Screen Size",
+          "42\" E Ink Mono"
+        ],
+        [
+          "Resolution",
+          "2160 × 2880"
+        ],
+        [
+          "Stylus",
+          "Wacom 4096 EMR"
+        ],
+        [
+          "OS / Wireless",
+          "Android 13 / Wi-Fi 6"
+        ]
+      ],
+      "spec": [
+        [
+          "Model",
+          "",
+          "IWB4200"
+        ],
+        [
+          "Screen Size",
+          "",
+          "42\""
+        ],
+        [
+          "Panel Type",
+          "",
+          "E Ink Monochrome"
+        ],
+        [
+          "Resolution",
+          "",
+          "2160 × 2880"
+        ],
+        [
+          "Interactive Touch",
+          "",
+          "Wacom 4096 Electromagnetic Pen"
+        ],
+        [
+          "Communication",
+          "",
+          "Wi-Fi 6, Bluetooth 5.0"
+        ],
+        [
+          "OS",
+          "",
+          "Android 13"
+        ],
+        [
+          "Battery",
+          "",
+          "15600 mA Li-ion (unit per source datasheet; confirm mAh rating)"
+        ],
+        [
+          "Material",
+          "",
+          "Metal Housing"
+        ],
+        [
+          "Operating Temperature",
+          "",
+          "-15 – 55 °C"
+        ]
+      ],
+      "new": true,
+      "epaper": true,
+      "series": "IWB Series"
+    },
+    {
+      "id": "EM1330",
+      "cat": 17,
+      "cn": "电子纸显示器",
+      "en": "E-Paper Monitor",
+      "cp": 13,
+      "size": "13.3",
+      "sizes": [
+        "13.3"
+      ],
+      "main": "ep-em1330-p1.jpg",
+      "acc": [],
+      "media": [],
+      "keys": [
+        [
+          "Screen Size",
+          "13.3\" E6 Mono"
+        ],
+        [
+          "Memory / Storage",
+          "2 GB + 16 GB"
+        ],
+        [
+          "Enclosure",
+          "Metal Housing"
+        ],
+        [
+          "Protection",
+          "IP54 (Optional)"
+        ]
+      ],
+      "spec": [
+        [
+          "Model",
+          "",
+          "EM1330"
+        ],
+        [
+          "Screen Size",
+          "",
+          "13.3\""
+        ],
+        [
+          "Panel Type",
+          "",
+          "E Ink E6 Monochrome"
+        ],
+        [
+          "Resolution",
+          "",
+          "Not disclosed in source datasheet"
+        ],
+        [
+          "System Memory",
+          "",
+          "2 GB + 16 GB (memory/storage types not specified in source sheet)"
+        ],
+        [
+          "Material",
+          "",
+          "Metal Housing"
+        ],
+        [
+          "Waterproof rating",
+          "",
+          "IP54 (optional)"
+        ]
+      ],
+      "new": true,
+      "epaper": true,
+      "series": "EM Series"
+    },
+    {
+      "id": "EM2530",
+      "cat": 17,
+      "cn": "电子纸显示器",
+      "en": "E-Paper Monitor",
+      "cp": 13,
+      "size": "25.3",
+      "sizes": [
+        "25.3"
+      ],
+      "main": "ep-em2530-p1.jpg",
+      "acc": [],
+      "media": [],
+      "keys": [
+        [
+          "Screen Size",
+          "25.3\" E Ink Color"
+        ],
+        [
+          "Memory / Storage",
+          "2 GB + 16 GB"
+        ],
+        [
+          "Enclosure",
+          "Metal Housing"
+        ],
+        [
+          "Protection",
+          "IP54 (Optional)"
+        ]
+      ],
+      "spec": [
+        [
+          "Model",
+          "",
+          "EM2530"
+        ],
+        [
+          "Screen Size",
+          "",
+          "25.3\""
+        ],
+        [
+          "Panel Type",
+          "",
+          "E Ink Color"
+        ],
+        [
+          "Resolution",
+          "",
+          "Not disclosed in source datasheet"
+        ],
+        [
+          "System Memory",
+          "",
+          "2 GB + 16 GB (memory/storage types not specified in source sheet)"
+        ],
+        [
+          "Material",
+          "",
+          "Metal Housing"
+        ],
+        [
+          "Waterproof rating",
+          "",
+          "IP54 (optional)"
+        ]
+      ],
+      "new": true,
+      "epaper": true,
+      "series": "EM Series"
+    },
+    {
+      "id": "KloudNote-Mini",
+      "cat": 18,
+      "cn": "电子纸记事本",
+      "en": "E-Paper Notebook",
+      "cp": 11,
+      "size": "9.7",
+      "sizes": [
+        "9.7"
+      ],
+      "main": "ep-kloudnote-mini-p1.jpg",
+      "acc": [],
+      "media": [],
+      "keys": [
+        [
+          "Screen Size",
+          "9.7\" Mono E-Paper"
+        ],
+        [
+          "Resolution",
+          "825 × 1200 (150 dpi)"
+        ],
+        [
+          "Battery",
+          "4100 mAh Li-ion"
+        ],
+        [
+          "Weight / Profile",
+          "420 g / 6.3 mm"
+        ]
+      ],
+      "spec": [
+        [
+          "Model",
+          "",
+          "KloudNote-Mini"
+        ],
+        [
+          "Series",
+          "",
+          "Kloudnote Series"
+        ],
+        [
+          "Screen Size",
+          "",
+          "9.7\""
+        ],
+        [
+          "Panel Type",
+          "",
+          "Monochrome E-Paper"
+        ],
+        [
+          "Resolution",
+          "",
+          "825 × 1200"
+        ],
+        [
+          "Pixel Density",
+          "",
+          "150 dpi"
+        ],
+        [
+          "Chipset",
+          "",
+          "Cortex-A35, Quad-Core, 1.3 GHz"
+        ],
+        [
+          "System Memory",
+          "",
+          "2GB LPDDR4 (4GB optional)"
+        ],
+        [
+          "Flash Memory",
+          "",
+          "32GB eMMC (64GB / 128GB optional)"
+        ],
+        [
+          "Interactive Touch",
+          "",
+          "Capacitive Touch, Electromagnetic Pen"
+        ],
+        [
+          "Communication",
+          "",
+          "2.4G/5G Wi-Fi, Bluetooth 5.0 (4G LTE optional)"
+        ],
+        [
+          "Supported Formats",
+          "",
+          "PDF, EPUB, TXT, HTML, RTF, FB2, DOC, MOBI, PPT, PNG, JPG, TIFF, BMP"
+        ],
+        [
+          "Interface",
+          "",
+          "Type-C"
+        ],
+        [
+          "OS",
+          "",
+          "Android 8.1"
+        ],
+        [
+          "Battery",
+          "",
+          "4100 mAh Li-ion"
+        ],
+        [
+          "Product Size (LxWxH)",
+          "",
+          "237 × 173.5 × 6.3 mm"
+        ],
+        [
+          "Weight",
+          "",
+          "420 g"
+        ]
+      ],
+      "new": true,
+      "epaper": true,
+      "series": "Kloudnote Series"
+    },
+    {
+      "id": "KloudNote-S",
+      "cat": 18,
+      "cn": "电子纸记事本",
+      "en": "E-Paper Notebook",
+      "cp": 11,
+      "size": "10.1",
+      "sizes": [
+        "10.1"
+      ],
+      "main": "ep-kloudnote-s-p1.jpg",
+      "acc": [],
+      "media": [],
+      "keys": [
+        [
+          "Screen Size",
+          "10.1\" Mono E-Paper"
+        ],
+        [
+          "Resolution",
+          "1200 × 1600 (200 dpi)"
+        ],
+        [
+          "Battery",
+          "3200 mAh Li-ion"
+        ],
+        [
+          "Weight / Profile",
+          "385 g / 6.0 mm"
+        ]
+      ],
+      "spec": [
+        [
+          "Model",
+          "",
+          "KloudNote-S"
+        ],
+        [
+          "Series",
+          "",
+          "Kloudnote Series"
+        ],
+        [
+          "Screen Size",
+          "",
+          "10.1\""
+        ],
+        [
+          "Panel Type",
+          "",
+          "Monochrome E-Paper"
+        ],
+        [
+          "Resolution",
+          "",
+          "1200 × 1600"
+        ],
+        [
+          "Pixel Density",
+          "",
+          "200 dpi"
+        ],
+        [
+          "Chipset",
+          "",
+          "Cortex-A35, Quad-Core, 1.3 GHz"
+        ],
+        [
+          "System Memory",
+          "",
+          "2GB LPDDR4 (4GB optional)"
+        ],
+        [
+          "Flash Memory",
+          "",
+          "32GB eMMC (64GB / 128GB optional)"
+        ],
+        [
+          "Interactive Touch",
+          "",
+          "Capacitive Touch, Electromagnetic Pen"
+        ],
+        [
+          "Communication",
+          "",
+          "2.4G/5G Wi-Fi, Bluetooth 4.2"
+        ],
+        [
+          "Supported Formats",
+          "",
+          "PDF, EPUB, TXT, HTML, RTF, FB2, DOC, MOBI, PPT, PNG, JPG, TIFF, BMP"
+        ],
+        [
+          "Interface",
+          "",
+          "Type-C"
+        ],
+        [
+          "OS",
+          "",
+          "Android 8.1"
+        ],
+        [
+          "Battery",
+          "",
+          "3200 mAh Li-ion"
+        ],
+        [
+          "Product Size (LxWxH)",
+          "",
+          "237 × 168 × 6.0 mm"
+        ],
+        [
+          "Weight",
+          "",
+          "385 g"
+        ]
+      ],
+      "new": true,
+      "epaper": true,
+      "series": "Kloudnote Series"
+    },
+    {
+      "id": "KloudNote-Slim",
+      "cat": 18,
+      "cn": "电子纸记事本",
+      "en": "E-Paper Notebook",
+      "cp": 11,
+      "size": "10.3",
+      "sizes": [
+        "10.3"
+      ],
+      "main": "ep-kloudnote-slim-p1.jpg",
+      "acc": [],
+      "media": [],
+      "keys": [
+        [
+          "Screen Size",
+          "10.3\" Mono E-Paper"
+        ],
+        [
+          "Resolution",
+          "1404 × 1872 (227 dpi)"
+        ],
+        [
+          "Platform",
+          "Cortex-A55 / Android 11"
+        ],
+        [
+          "Weight / Profile",
+          "390 g / 5.3 mm"
+        ]
+      ],
+      "spec": [
+        [
+          "Model",
+          "",
+          "KloudNote-Slim"
+        ],
+        [
+          "Series",
+          "",
+          "Kloudnote Series"
+        ],
+        [
+          "Screen Size",
+          "",
+          "10.3\""
+        ],
+        [
+          "Panel Type",
+          "",
+          "Monochrome E-Paper"
+        ],
+        [
+          "Resolution",
+          "",
+          "1404 × 1872"
+        ],
+        [
+          "Pixel Density",
+          "",
+          "227 dpi"
+        ],
+        [
+          "Chipset",
+          "",
+          "Cortex-A55, Quad-Core, 1.8 GHz"
+        ],
+        [
+          "System Memory",
+          "",
+          "2GB LPDDR4 (4GB optional)"
+        ],
+        [
+          "Flash Memory",
+          "",
+          "64GB eMMC (32GB / 128GB optional)"
+        ],
+        [
+          "Interactive Touch",
+          "",
+          "Capacitive Touch, Electromagnetic Pen"
+        ],
+        [
+          "Communication",
+          "",
+          "2.4G/5G Wi-Fi, Bluetooth 4.2"
+        ],
+        [
+          "Supported Formats",
+          "",
+          "PDF, EPUB, TXT, HTML, RTF, FB2, DOC, MOBI, PPT, PNG, JPG, TIFF, BMP"
+        ],
+        [
+          "Interface",
+          "",
+          "Type-C"
+        ],
+        [
+          "OS",
+          "",
+          "Android 11"
+        ],
+        [
+          "Battery",
+          "",
+          "3000 mAh Li-ion"
+        ],
+        [
+          "Product Size (LxWxH)",
+          "",
+          "230.6 × 183 × 5.3 mm"
+        ],
+        [
+          "Weight",
+          "",
+          "390 g"
+        ]
+      ],
+      "new": true,
+      "epaper": true,
+      "series": "Kloudnote Series"
     }
   ]
 }

@@ -36,6 +36,7 @@ CATEGORY_GROUPS = [
     ("Smart Space & Meeting", [8, 11, 12]),
     ("Retail, Counter & POS", [9, 10, 3, 4]),
     ("Tablets & Monitors", [2, 13]),
+    ("E-Paper & E Ink", [14, 15, 16, 17, 18]),
 ]
 
 CAT_META = {
@@ -182,16 +183,72 @@ CAT_META = {
             "Control room operator desks and lab instrumentation",
         ],
     },
+    14: {
+        "short": "E-Paper Signage",
+        "slug": "e-paper-digital-signage",
+        "desc": "Ultra-low-power E Ink Spectra 6, Kaleido Plus, OED Full Color, and monochrome outdoor e-paper digital signage (13.3\" to 32\") with Android, Wi-Fi/Bluetooth, optional 4G LTE/IP54, and DC/battery/solar power.",
+        "scenarios": [
+            "Retail shelf-edge posters, endcap promotions, and cable-free store signage",
+            "Transit stops, campuses, and semi-outdoor boards with battery or solar power",
+            "Museums, galleries, and corporate lobbies seeking print-like glare-free visuals",
+            "Energy-saving public notices and wide-temperature outdoor displays",
+        ],
+    },
+    15: {
+        "short": "E-Paper Photo Frame",
+        "slug": "e-paper-digital-photo-frame",
+        "desc": "10\" E Ink E6 color e-paper digital photo frame (1600 × 1200, 200 PPI) delivering up to 12 months of battery life per charge with 2.4G Wi-Fi and BLE 4.0 in a metal housing.",
+        "scenarios": [
+            "Boutique retail art, menu, and decorative countertop showcases",
+            "Hospitality suites, reception desks, and gallery gift shops",
+            "Cordless home and office art displays with zero backlight glare",
+            "Low-maintenance remote signage refreshed twice daily for up to a year",
+        ],
+    },
+    16: {
+        "short": "E-Paper Whiteboard",
+        "slug": "e-paper-interactive-whiteboard",
+        "desc": "Large-format 42\" monochrome E Ink interactive whiteboard (2160 × 2880) with Wacom 4096 electromagnetic pen input, Android 13, Wi-Fi 6, Bluetooth 5.0, and wide-temperature metal housing.",
+        "scenarios": [
+            "Executive conference rooms and paperless brainstorming hubs",
+            "University lecture halls, seminar rooms, and training centers",
+            "Architecture, engineering, and studio planning boards",
+            "Low-power wide-temperature (-15 to 55 °C) collaborative displays",
+        ],
+    },
+    17: {
+        "short": "E-Paper Monitor",
+        "slug": "e-paper-monitor",
+        "desc": "Eye-friendly 13.3\" monochrome and 25.3\" color E Ink monitors featuring 2 GB + 16 GB configuration, metal enclosures, and optional IP54 protection for low-power commercial viewing.",
+        "scenarios": [
+            "Low-strain reading, coding, and extended office monitor setups",
+            "Static dashboard, ticker, and status monitoring displays",
+            "Medical, laboratory, and control room glare-free auxiliary screens",
+            "Commercial installations requiring durable metal housing and optional IP54",
+        ],
+    },
+    18: {
+        "short": "E-Paper Notebook",
+        "slug": "e-paper-notebook",
+        "desc": "Slim monochrome e-paper notebooks (9.7\" to 10.3\") in the Kloudnote series with dual capacitive + electromagnetic pen input, Android 8.1/11, Type-C, Wi-Fi/Bluetooth, and multi-format document reading.",
+        "scenarios": [
+            "Digital note-taking, PDF annotation, and paperless executive meetings",
+            "Field inspection, education, and enterprise document review workflows",
+            "Lightweight e-reading across EPUB, PDF, MOBI, DOC, and PPT formats",
+            "Long-battery mobile productivity with glare-free paper-like comfort",
+        ],
+    },
 }
 
 SPEC_GROUPS = [
     ("Display & Touch", {
-        "Screen Size", "Panel Type", "Resolution", "Interactive Touch",
+        "Screen Size", "Panel Type", "Resolution", "Pixel Density", "Interactive Touch",
         "Brightness", "View Angle", "Contrast Ratio", "Aspect Ratio",
         "Touch IC", "XY Channel", "Camera",
     }),
     ("Platform & Connectivity", {
-        "Chipset", "System Memory", "Flash Memory", "OS", "Communication",
+        "Model", "Series", "Chipset", "System Memory", "Flash Memory", "OS", "Communication",
+        "Supported Formats",
     }),
     ("Interfaces, Audio & Features", {
         "Input/Output", "Interface", "Microphone", "Speaker",
@@ -200,9 +257,9 @@ SPEC_GROUPS = [
         "POE/RFID/NFC", "NFC", "NFC/RFID", "External devices",
     }),
     ("Power, Enclosure & Mounting", {
-        "Power Input", "Battery", "Color", "Material", "Process",
-        "Waterproof rating", "Storage Temperature", "VESA Mount",
-        "Product Size (LxWxH)",
+        "Power Input", "Battery", "Battery Life", "Color", "Material", "Process",
+        "Waterproof rating", "Operating Temperature", "Storage Temperature", "VESA Mount",
+        "Product Size (LxWxH)", "Weight",
     }),
 ]
 
@@ -339,6 +396,207 @@ def build_product_copy(p: dict) -> dict:
 
     has_poe = has_val(io_val + " " + nfc, "poe")
     has_wifi6 = has_val(comm, "ax", "wi-fi 6", "wifi 6")
+
+    # E-Paper specialized branch (categories 14-18)
+    if p.get("epaper") or p["cat"] in (14, 15, 16, 17, 18):
+        panel_val = real_val(sm.get("Panel Type", ""))
+        series_val = real_val(sm.get("Series", "") or p.get("series", ""))
+        weight_val = real_val(sm.get("Weight", ""))
+        op_temp = real_val(sm.get("Operating Temperature", ""))
+        power_in = real_val(sm.get("Power Input", ""))
+        ppi = real_val(sm.get("Pixel Density", ""))
+        bat_life = real_val(sm.get("Battery Life", ""))
+        formats = real_val(sm.get("Supported Formats", ""))
+        res_clean = "" if "not disclosed" in res_raw.lower() else res_raw
+
+        if p["cat"] == 14:
+            base_name = f"{size_title} {panel_val} E-Paper Digital Signage" if panel_val else f"{size_title} E-Paper Digital Signage"
+        elif p["cat"] == 15:
+            base_name = f"{size_title} {panel_val} Digital Photo Frame"
+        elif p["cat"] == 16:
+            base_name = f"{size_title} {panel_val} Interactive Whiteboard"
+        elif p["cat"] == 17:
+            base_name = f"{size_title} {panel_val} Monitor"
+        else:
+            base_name = f"{size_title} {panel_val} Notebook"
+
+        h1_title = f"{base_name} ({pid})"
+        page_title = f"{h1_title} | {BRAND}"
+
+        parts = [f"The {BRAND} {pid} is a {size_title} {cat_name.lower()}"]
+        if panel_val:
+            parts[0] += f" with a {panel_val} display"
+        if res_clean:
+            parts[0] += f" ({res_clean}{' / ' + ppi if ppi else ''})"
+        if chip_val:
+            parts.append(f"powered by {chip_val.split(',')[0].strip()}")
+        if os_val:
+            parts.append(f"running {os_val}")
+        summary = ", ".join(parts) + "."
+
+        extras = []
+        if ram and rom:
+            extras.append(f"{ram} RAM / {rom} storage")
+        elif ram:
+            extras.append(ram)
+        if comm:
+            extras.append(comm)
+        if power_in:
+            extras.append(f"{power_in} power")
+        if bat_life:
+            extras.append(f"{bat_life} battery life")
+        elif battery:
+            extras.append(f"battery ({battery.split('(')[0].strip()})")
+        if water:
+            extras.append(f"{water} protection")
+        if weight_val:
+            extras.append(f"{weight_val} weight")
+        if extras:
+            summary += " Key hardware highlights include " + ", ".join(extras[:5]) + "."
+
+        meta_desc = summary
+        if len(meta_desc) > 165:
+            meta_desc = meta_desc[:162].rsplit(" ", 1)[0] + "..."
+
+        f1_bits = [x for x in [
+            f"{size_title} {panel_val} reflective panel" if panel_val else f"{size_title} e-paper panel",
+            f"{res_clean} resolution" if res_clean else "",
+            ppi,
+            touch,
+        ] if x]
+        features = [
+            (
+                "Paper-Like Reflective Display",
+                "Built with a " + ", ".join(f1_bits)
+                + ". Delivers glare-free, print-like visibility with ultra-low power consumption under ambient lighting.",
+            ),
+        ]
+        if p["cat"] == 15:
+            features.append((
+                "Ultra-Long Wireless Standby",
+                f"Connects via {comm or 'wireless'} with {bat_life or 'long-life battery'} powered by {battery or 'internal Li-ion battery'}, ideal for cordless retail, gallery, and tabletop showcase placement.",
+            ))
+        elif p["cat"] == 17:
+            features.append((
+                "Compact Commercial Configuration",
+                f"Configured with {ram or '2 GB + 16 GB'} in a durable {sm.get('Material', 'metal housing')} for dependable eye-friendly monitoring and static signage deployments.",
+            ))
+        else:
+            p2_bits = [x for x in [
+                f"{chip_val} processor" if chip_val else "",
+                f"{ram} memory" if ram else "",
+                f"{rom} storage" if rom else "",
+                os_val,
+            ] if x]
+            features.append((
+                "Android E-Paper Platform",
+                "Equipped with " + ", ".join(p2_bits)
+                + ". Supports flexible software deployment, remote content management, and commercial integration.",
+            ))
+
+        d3_bits = [x for x in [
+            f"power input ({power_in})" if power_in else "",
+            f"wireless ({comm})" if comm else "",
+            f"operating temp {op_temp}" if op_temp else "",
+            f"dimensions {dim}" if dim else "",
+            f"weight {weight_val}" if weight_val else "",
+            f"protection {water}" if water else "",
+        ] if x]
+        features.append((
+            "Power, Enclosure & Field Readiness",
+            "Engineered for practical rollout with " + ", ".join(d3_bits[:4])
+            + (f" and {formats} document support." if formats else "."),
+        ))
+
+        faqs = [
+            (
+                f"What display panel and resolution does the {BRAND} {pid} feature?",
+                f"Model {pid} uses a {size_title} {panel_val or 'E Ink'} display"
+                + (f" with {res_clean} resolution" if res_clean else " (exact resolution is not disclosed in the source datasheet)")
+                + (f" ({ppi})" if ppi else "") + ".",
+            ),
+        ]
+        if p["cat"] == 14:
+            faqs.append((
+                f"What power options and environmental protection does the {pid} support?",
+                f"It supports {power_in or 'DC IN / battery / solar'}, operates from {op_temp or '0–50 °C'}, and offers {water or 'IP54 (optional)'} inside a metal enclosure.",
+            ))
+        elif p["cat"] == 15:
+            faqs.append((
+                f"How long does the {pid} battery last?",
+                f"Battery life is rated up to {bat_life} using a {battery}.",
+            ))
+        elif p["cat"] == 16:
+            faqs.append((
+                f"Does the {pid} support stylus writing and wireless connectivity?",
+                f"Yes. It supports {touch} along with {comm} and operates across {op_temp}.",
+            ))
+        elif p["cat"] == 18:
+            faqs.append((
+                f"What document formats and touch inputs does the {pid} support?",
+                f"It supports {touch} input and reads {formats} files, connecting via {io_val or 'Type-C'} and {comm}.",
+            ))
+        else:
+            faqs.append((
+                f"What enclosure and protection options are available for {pid}?",
+                f"It ships in a {sm.get('Material', 'metal housing')} with {water or 'optional IP54'} protection.",
+            ))
+        faqs.append((
+            f"Does {BRAND} support OEM/ODM customization for model {pid}?",
+            f"Yes. {LEGAL_NAME} ({BRAND}) supports bulk OEM/ODM customization including logo branding, pre-installed software/OS imaging, optional 4G LTE/IP54 modules, and custom enclosures depending on volume. Contact {CONTACT_EMAIL} or WhatsApp {PHONE_DISPLAY}.",
+        ))
+
+        badges = []
+        if "spectra 6" in panel_val.lower():
+            badges.append("Spectra 6")
+        elif "kaleido" in panel_val.lower():
+            badges.append("Kaleido+")
+        elif "oed" in panel_val.lower():
+            badges.append("OED Color")
+        elif "e6" in panel_val.lower():
+            badges.append("E Ink E6")
+        elif "e ink" in panel_val.lower():
+            badges.append("E Ink")
+        else:
+            badges.append("E-Paper")
+        if os_val:
+            badges.append(os_val)
+        elif ppi:
+            badges.append(ppi)
+        if has_val(power_in, "solar"):
+            badges.append("Solar")
+        elif has_val(touch, "wacom", "electromagnetic"):
+            badges.append("EMR Pen")
+        elif has_val(water, "ip54"):
+            badges.append("IP54")
+        elif bat_life:
+            badges.append("12-Mo Bat")
+
+        return {
+            "h1": h1_title,
+            "title": page_title,
+            "base_name": base_name,
+            "cat_name": cat_name,
+            "size_title": size_title,
+            "summary": summary,
+            "meta_desc": meta_desc,
+            "features": features,
+            "faqs": faqs,
+            "badges": badges[:3],
+            "is_4k": False,
+            "has_led": False,
+            "has_poe": False,
+            "has_water": bool(water),
+            "has_battery": bool(battery or has_val(power_in, "battery")),
+            "is_epaper": True,
+            "chip_raw": chip_val,
+            "chip_short": chip_short or panel_val,
+            "res_raw": res_clean or res_raw,
+            "os_val": os_val,
+            "dim": dim,
+            "color": color,
+            "bright": "",
+        }
 
     # Build distinctive product name (used for H1 and <title>)
     if p["cat"] == 8 and "With LED Light Bar" in cat_name:
@@ -787,8 +1045,9 @@ def render_sidebar(prefix: str, cats: list, active_cat_no: int | None, total_cou
       <label class="facet-item"><input type="checkbox" data-filter="feat" value="led" data-label="RGB LED Bar"> RGB LED Light Bar</label>
       <label class="facet-item"><input type="checkbox" data-filter="feat" value="poe" data-label="PoE"> PoE Support</label>
       <label class="facet-item"><input type="checkbox" data-filter="feat" value="4k" data-label="4K Optional"> 4K Optional</label>
-      <label class="facet-item"><input type="checkbox" data-filter="feat" value="ip65" data-label="IP65"> IP65 Waterproof</label>
+      <label class="facet-item"><input type="checkbox" data-filter="feat" value="ip65" data-label="IP65 / IP54"> IP65 / IP54 Protection</label>
       <label class="facet-item"><input type="checkbox" data-filter="feat" value="battery" data-label="Battery"> Built-in Battery</label>
+      <label class="facet-item"><input type="checkbox" data-filter="feat" value="epaper" data-label="E-Paper / E Ink"> E-Paper / E Ink</label>
     </div>
   </div>
   <div class="filter-group">
@@ -817,6 +1076,8 @@ def render_product_card(p: dict, copy: dict, slug: str, prefix: str) -> str:
         feats.append("ip65")
     if copy["has_battery"]:
         feats.append("battery")
+    if copy.get("is_epaper") or p.get("epaper"):
+        feats.append("epaper")
     chips = []
     clow = (copy["chip_raw"] or "").lower()
     if "rk3568" in clow:
@@ -901,7 +1162,7 @@ def main() -> None:
         f"- WhatsApp: https://wa.me/{WHATSAPP_NUMBER} ({PHONE_DISPLAY})",
         f"- Address: {ADDRESS}",
         "",
-        "## Product Index (55 Models Across 13 Categories)",
+        f"## Product Index ({len(enriched)} Models Across {len(cats)} Categories)",
     ]
     llms_full_lines = list(llms_lines) + [""]
 
@@ -941,7 +1202,7 @@ def main() -> None:
                 scene_items.append((m["src"], label))
 
         thumbs_html = ""
-        if len(gallery) > 1:
+        if gallery:
             thumbs_html = '<div class="pd-thumbs">' + "".join(
                 f'<button type="button" class="pd-thumb{" active" if i == 0 else ""}{" scene" if g["scene"] else ""}" '
                 f'data-src="{prefix}img/{esc(g["src"])}" data-alt="{esc(g["alt"])}" data-scene="{"1" if g["scene"] else "0"}" '
@@ -1005,7 +1266,7 @@ def main() -> None:
         # JSON-LD structured data (Product + BreadcrumbList + FAQPage)
         additional_props = []
         for k, v in [(r[0].strip(), clean_val(r[2])) for r in p.get("spec", [])]:
-            if k in {"Screen Size", "Resolution", "Chipset", "System Memory", "Flash Memory", "OS", "Brightness", "Interactive Touch", "Communication", "Product Size (LxWxH)", "LED Light bar", "Waterproof rating", "Battery", "VESA Mount"}:
+            if k in {"Screen Size", "Panel Type", "Resolution", "Pixel Density", "Chipset", "System Memory", "Flash Memory", "OS", "Brightness", "Interactive Touch", "Communication", "Product Size (LxWxH)", "Weight", "LED Light bar", "Waterproof rating", "Operating Temperature", "Power Input", "Battery", "Battery Life", "VESA Mount"}:
                 additional_props.append({"@type": "PropertyValue", "name": k, "value": v})
 
         product_ld = {
@@ -1130,7 +1391,7 @@ def main() -> None:
         <h2>Related Products</h2>
         <p>Explore similar screen sizes and commercial platforms in the {BRAND} lineup.</p>
       </div>
-      <a class="btn btn-outline btn-sm" href="{prefix}products/index.html">View All 55 Products &rarr;</a>
+      <a class="btn btn-outline btn-sm" href="{prefix}products/index.html">View All {len(enriched)} Products &rarr;</a>
     </div>
     <div class="product-grid">{related_html}</div>
   </section>
@@ -1168,9 +1429,9 @@ def main() -> None:
     catalog_ld = {
         "@context": "https://schema.org",
         "@type": "CollectionPage",
-        "name": f"Commercial Digital Signage Products | {BRAND}",
+        "name": f"Commercial Digital Signage & E-Paper Products | {BRAND}",
         "url": f"{SITE_URL}/products/",
-        "description": f"Browse all 55 {BRAND} commercial digital signage models across 13 categories including meeting room displays, L-type kiosks, POS terminals, and touchscreen monitors.",
+        "description": f"Browse all {len(enriched)} {BRAND} commercial digital signage and e-paper models across {len(cats)} categories including meeting room displays, L-type kiosks, POS terminals, touchscreen monitors, and E Ink displays.",
         "mainEntity": {
             "@type": "ItemList",
             "numberOfItems": len(enriched),
@@ -1190,7 +1451,7 @@ def main() -> None:
 <section class="page-hero">
   <div class="container">
     <h1>{BRAND} 2026 Product Catalog</h1>
-    <p>Filter all 55 commercial Android digital signage models by category group, screen size, hardware features, or Rockchip/MediaTek platform. Click any product for its standalone SEO-indexed specification page.</p>
+    <p>Filter all {len(enriched)} commercial Android digital signage and E Ink e-paper models by category group, screen size, hardware features, or platform. Click any product for its standalone SEO-indexed specification page.</p>
   </div>
 </section>
 <main class="container section" style="padding-top:28px">
@@ -1217,8 +1478,8 @@ def main() -> None:
 {render_footer("../", cats)}"""
 
     catalog_html = html_shell(
-        title=f"All Commercial Digital Signage Products (55 Models) | {BRAND}",
-        description=f"Browse 55 {BRAND} commercial digital signage models across 13 categories: meeting room displays, interactive signage, L-type kiosks, POS terminals, smart home panels, medical displays, and touchscreen monitors.",
+        title=f"All Digital Signage & E-Paper Products ({len(enriched)} Models) | {BRAND}",
+        description=f"Browse {len(enriched)} {BRAND} commercial digital signage and E Ink e-paper models across {len(cats)} categories: meeting room displays, interactive signage, L-type kiosks, POS terminals, e-paper signage, whiteboards, monitors, and notebooks.",
         canonical=f"{SITE_URL}/products/",
         prefix="../",
         body_html=catalog_body,
@@ -1431,18 +1692,18 @@ def main() -> None:
     <div>
       <span class="eyebrow">2026 Commercial Display Lineup &middot; {LEGAL_NAME}</span>
       <h1>Commercial Interactive Digital Signage Built for OEM &amp; Global Rollout</h1>
-      <p>Discover 55 production-ready Android displays, meeting room scheduling panels with RGB LED bars, L-type desktop kiosks, POS terminals, and touchscreen monitors — each with its own dedicated specification page.</p>
+      <p>Discover {len(enriched)} production-ready Android displays, meeting room scheduling panels with RGB LED bars, L-type desktop kiosks, POS terminals, touchscreen monitors, and E Ink e-paper displays — each with its own dedicated specification page.</p>
       <div class="hero-actions">
-        <a class="btn btn-primary" style="background:#fff;color:var(--blue)" href="products/index.html">Browse All 55 Products &rarr;</a>
+        <a class="btn btn-primary" style="background:#fff;color:var(--blue)" href="products/index.html">Browse All {len(enriched)} Products &rarr;</a>
         <a class="btn btn-wa" href="{esc(home_links['whatsapp'])}" target="_blank" rel="noopener">{ICON_WA}<span>WhatsApp Quote</span></a>
         <a class="btn btn-ghost-light" href="catalogue-book.html">Open Flipbook Catalogue</a>
       </div>
     </div>
     <div class="hero-stats">
-      <div class="stat-card"><div class="stat-num">55</div><div class="stat-label">Standalone Product Pages</div></div>
-      <div class="stat-card"><div class="stat-num">13</div><div class="stat-label">Commercial Categories</div></div>
-      <div class="stat-card"><div class="stat-num">8&quot;–55&quot;</div><div class="stat-label">Display Size Range</div></div>
-      <div class="stat-card"><div class="stat-num">Android</div><div class="stat-label">RK3568 / RK3576S / RK3588S2</div></div>
+      <div class="stat-card"><div class="stat-num">{len(enriched)}</div><div class="stat-label">Standalone Product Pages</div></div>
+      <div class="stat-card"><div class="stat-num">{len(cats)}</div><div class="stat-label">Commercial Categories</div></div>
+      <div class="stat-card"><div class="stat-num">8&quot;–55&quot;</div><div class="stat-label">LCD &amp; E Ink Size Range</div></div>
+      <div class="stat-card"><div class="stat-num">Android</div><div class="stat-label">Rockchip &amp; E Ink Platforms</div></div>
     </div>
   </div>
 </section>
@@ -1465,7 +1726,7 @@ def main() -> None:
         <h2>Featured Models</h2>
         <p>High-demand commercial displays across meeting rooms, retail, hospitality, smart home, and healthcare.</p>
       </div>
-      <a class="btn btn-outline btn-sm" href="products/index.html">See All 55 Models &rarr;</a>
+      <a class="btn btn-outline btn-sm" href="products/index.html">See All {len(enriched)} Models &rarr;</a>
     </div>
     <div class="product-grid">{featured_html}</div>
   </section>
@@ -1512,8 +1773,8 @@ def main() -> None:
 {render_footer("", cats)}"""
 
     home_html = html_shell(
-        title=f"{BRAND} Commercial Digital Signage | 55 Android Displays & Kiosks",
-        description=f"{BRAND} ({LEGAL_NAME}) 2026 catalog: 55 commercial Android digital signage models across 13 categories with dedicated specs for meeting room displays, L-type kiosks, POS terminals, and touchscreen monitors.",
+        title=f"{BRAND} Commercial Digital Signage & E-Paper | {len(enriched)} Displays & Kiosks",
+        description=f"{BRAND} ({LEGAL_NAME}) 2026 catalog: {len(enriched)} commercial Android digital signage and E Ink e-paper models across {len(cats)} categories with dedicated specs.",
         canonical=f"{SITE_URL}/",
         prefix="",
         body_html=home_body,

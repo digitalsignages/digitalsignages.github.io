@@ -12,7 +12,7 @@
 - WhatsApp: https://wa.me/8617757838687 (+86 17757838687)
 - Address: Room 704, Building 14, Jingfa Manufacturing Area, Gushu Community, Xixiang Street, Bao'an District, Shenzhen, Guangdong 518000, China
 
-## Product Index (55 Models Across 13 Categories)
+## Product Index (72 Models Across 18 Categories)
 
 ### 01. Android Commercial All-in-One PC (2 models) — https://digitalsignages.github.io/category/android-commercial-all-in-one-pc/
 - [01-01: 10.1" Android Commercial All-in-One PC with Built-in Battery](https://digitalsignages.github.io/products/01-01-10-1-android-commercial-all-in-one-pc/) — 10.1" | 1280×800 | RK3576S | Android 14
@@ -94,6 +94,33 @@
 ### 13. Touchscreen Monitor (2 models) — https://digitalsignages.github.io/category/commercial-touchscreen-monitor/
 - [13-01: 15.6" Commercial Touchscreen Monitor](https://digitalsignages.github.io/products/13-01-15-6-touchscreen-monitor/) — 15.6" | 1920×1080 | Realtek RTD2555T | Monitor
 - [13-02: 21.5" / 23.8" Commercial Touchscreen Monitor](https://digitalsignages.github.io/products/13-02-21-5-23-8-touchscreen-monitor/) — 21.5" / 23.8" | 1920×1080 | Realtek RTD2555T | Monitor
+
+### 14. E-Paper Digital Signage (10 models) — https://digitalsignages.github.io/category/e-paper-digital-signage/
+- [EPC1330: 13.3" E Ink Spectra 6 E-Paper Digital Signage](https://digitalsignages.github.io/products/epc1330-13-3-e-paper-digital-signage/) — 13.3" | 1200 × 1600 | Cortex-A55 | Android 11
+- [EPC1330B: 13.3" E Ink Monochrome E-Paper Digital Signage](https://digitalsignages.github.io/products/epc1330b-13-3-e-paper-digital-signage/) — 13.3" | 1200 × 1600 | Cortex-A35 | Android 8.1
+- [EPC2530: 25.3" E Ink Spectra 6 E-Paper Digital Signage](https://digitalsignages.github.io/products/epc2530-25-3-e-paper-digital-signage/) — 25.3" | 3200 × 1800 | Cortex-A55 | Android 11
+- [EPC2530K: 25.3" E Ink Kaleido Plus E-Paper Digital Signage](https://digitalsignages.github.io/products/epc2530k-25-3-e-paper-digital-signage/) — 25.3" | 3200 × 1800 | Cortex-A55 | Android 11
+- [EPC2800: 28" E Ink Color E-Paper Digital Signage](https://digitalsignages.github.io/products/epc2800-28-e-paper-digital-signage/) — 28" | 3840 × 1080 | Cortex-A55 | Android 11
+- [EPC2800B: 28" E Ink Monochrome E-Paper Digital Signage](https://digitalsignages.github.io/products/epc2800b-28-e-paper-digital-signage/) — 28" | 3840 × 1080 | Cortex-A55 | Android 11
+- [EPC2850: 28.5" E Ink Spectra 6 E-Paper Digital Signage](https://digitalsignages.github.io/products/epc2850-28-5-e-paper-digital-signage/) — 28.5" | 3060 × 2160 | Cortex-A55 | Android 11
+- [EPC3120: 31.2" OED Full Color E-Paper Digital Signage](https://digitalsignages.github.io/products/epc3120-31-2-e-paper-digital-signage/) — 31.2" | 2560 × 1440 | Cortex-A55 | Android 11
+- [EPC3200: 31.5" E Ink Full Color E-Paper Digital Signage](https://digitalsignages.github.io/products/epc3200-31-5-e-paper-digital-signage/) — 31.5" | 2560 × 1440 | Cortex-A55 | Android 11
+- [EPC3200B: 32" E Ink Monochrome E-Paper Digital Signage](https://digitalsignages.github.io/products/epc3200b-32-e-paper-digital-signage/) — 32" | 2560 × 1440 | Cortex-A55 | Android 11
+
+### 15. E-Paper Digital Photo Frame (1 models) — https://digitalsignages.github.io/category/e-paper-digital-photo-frame/
+- [EPC1000: 10" E Ink E6 Color Digital Photo Frame](https://digitalsignages.github.io/products/epc1000-10-e-paper-digital-photo-frame/) — 10" | 1600 × 1200 | E Ink E6 Color | Monitor
+
+### 16. E-Paper Interactive Whiteboard (1 models) — https://digitalsignages.github.io/category/e-paper-interactive-whiteboard/
+- [IWB4200: 42" E Ink Monochrome Interactive Whiteboard](https://digitalsignages.github.io/products/iwb4200-42-e-paper-interactive-whiteboard/) — 42" | 2160 × 2880 | E Ink Monochrome | Android 13
+
+### 17. E-Paper Monitor (2 models) — https://digitalsignages.github.io/category/e-paper-monitor/
+- [EM1330: 13.3" E Ink E6 Monochrome Monitor](https://digitalsignages.github.io/products/em1330-13-3-e-paper-monitor/) — 13.3" | Not disclosed in source datasheet | E Ink E6 Monochrome | Monitor
+- [EM2530: 25.3" E Ink Color Monitor](https://digitalsignages.github.io/products/em2530-25-3-e-paper-monitor/) — 25.3" | Not disclosed in source datasheet | E Ink Color | Monitor
+
+### 18. E-Paper Notebook (3 models) — https://digitalsignages.github.io/category/e-paper-notebook/
+- [KloudNote-Mini: 9.7" Monochrome E-Paper Notebook](https://digitalsignages.github.io/products/kloudnote-mini-9-7-e-paper-notebook/) — 9.7" | 825 × 1200 | Cortex-A35 | Android 8.1
+- [KloudNote-S: 10.1" Monochrome E-Paper Notebook](https://digitalsignages.github.io/products/kloudnote-s-10-1-e-paper-notebook/) — 10.1" | 1200 × 1600 | Cortex-A35 | Android 8.1
+- [KloudNote-Slim: 10.3" Monochrome E-Paper Notebook](https://digitalsignages.github.io/products/kloudnote-slim-10-3-e-paper-notebook/) — 10.3" | 1404 × 1872 | Cortex-A55 | Android 11
 
 ## Engineering Field Guides (5 Guides) — https://digitalsignages.github.io/guides/
 - [How Many Nits Do Commercial Digital Signage Displays Actually Need?](https://digitalsignages.github.io/guides/commercial-display-nits/) — Match 250–3,000+ nits to indoor, retail, window-facing, and outdoor lighting — plus why high-Tni panels and anti-glare haze matter just as much as raw brightness.
